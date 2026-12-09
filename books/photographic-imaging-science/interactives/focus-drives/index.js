@@ -1,8 +1,9 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { tabs } from "../common/tabs.js";
 import { mountThreeLesson } from "../common/three-lesson.js";
 import { stepperSpec, voiceSpec, ultrasonicSpec } from "./lesson.js";
 import { stepperScene, voiceScene, ultrasonicScene } from "./scene.js";
-export function mount(context) {
+function mount(context) {
   return tabs({
     ...context,
     title: "三维对焦驱动",
@@ -25,3 +26,6 @@ export function mount(context) {
     ],
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

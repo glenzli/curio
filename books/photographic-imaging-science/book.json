@@ -6,156 +6,166 @@
   "description": "从光子、曝光和CMOS读出，到噪声、颜色、RAW与整套镜头成像。序章及18章正文配有可恢复参数的实验、光路回放和静态图，涵盖常见镜组、眩光、数字稳像与呼吸补偿、尺寸减重、增距和近摄附件及对焦驱动。计算保留已知输入与独立对照，练习均附答案。",
   "author": "Glen Li",
   "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
   "chapters": [
     {
-      "id": "preface",
       "title": "序章：从一次曝光开始",
-      "file": "00_preface_scope_and_measurement.md"
+      "file": "00_preface_scope_and_measurement.md",
+      "id": "preface"
     },
     {
-      "id": "radiometry",
       "title": "第一章：辐射度学、光圈与曝光量",
-      "file": "01_radiometry_aperture_and_exposure.md"
+      "file": "01_radiometry_aperture_and_exposure.md",
+      "id": "radiometry"
     },
     {
-      "id": "photons",
       "title": "第二章：从光子到电子：硅光电转换与像素",
-      "file": "02_photons_silicon_and_pixels.md"
+      "file": "02_photons_silicon_and_pixels.md",
+      "id": "photons"
     },
     {
-      "id": "cmos",
       "title": "第三章：CMOS 像素、读出链与模数转换",
-      "file": "03_cmos_pixels_readout_and_adc.md"
+      "file": "03_cmos_pixels_readout_and_adc.md",
+      "id": "cmos"
     },
     {
-      "id": "noise",
       "title": "第四章：噪声、信噪比、满阱与动态范围",
-      "file": "04_noise_snr_full_well_and_dynamic_range.md"
+      "file": "04_noise_snr_full_well_and_dynamic_range.md",
+      "id": "noise"
     },
     {
-      "id": "iso",
       "title": "第五章：ISO、曝光指数、增益与“双原生”",
-      "file": "05_iso_exposure_index_and_gain.md"
+      "file": "05_iso_exposure_index_and_gain.md",
+      "id": "iso"
     },
     {
-      "id": "sensor-architectures",
       "title": "第六章：滚动/全局快门、背照、堆栈与曲面传感器",
-      "file": "06_shutters_bsi_stacking_and_curved_sensors.md"
+      "file": "06_shutters_bsi_stacking_and_curved_sensors.md",
+      "id": "sensor-architectures"
     },
     {
-      "id": "color-sampling",
       "title": "第七章：色彩滤阵、采样、去马赛克与色彩矩阵",
-      "file": "07_color_filter_sampling_and_demosaicing.md"
+      "file": "07_color_filter_sampling_and_demosaicing.md",
+      "id": "color-sampling"
     },
     {
-      "id": "hdr",
       "title": "第八章：包围曝光、多帧降噪与现代 HDR 合成",
-      "file": "08_computational_exposure_and_hdr.md"
+      "file": "08_computational_exposure_and_hdr.md",
+      "id": "hdr"
     },
     {
-      "id": "transfer-curves",
       "title": "第九章：Gamma、Log、曝光指数与显示变换",
-      "file": "09_gamma_log_exposure_index_and_display.md"
+      "file": "09_gamma_log_exposure_index_and_display.md",
+      "id": "transfer-curves"
     },
     {
-      "id": "raw",
       "title": "第十章：静态 RAW、视频 RAW、压缩与元数据",
-      "file": "10_still_raw_video_raw_and_compression.md"
+      "file": "10_still_raw_video_raw_and_compression.md",
+      "id": "raw"
     },
     {
-      "id": "geometrical-optics",
       "title": "第十一章：几何光学、近轴矩阵与镜头基本量",
-      "file": "11_geometrical_optics_and_paraxial_systems.md"
+      "file": "11_geometrical_optics_and_paraxial_systems.md",
+      "id": "geometrical-optics"
     },
     {
-      "id": "diffraction",
       "title": "第十二章：衍射、PSF、OTF、MTF 与采样",
-      "file": "12_diffraction_psf_otf_mtf_and_sampling.md"
+      "file": "12_diffraction_psf_otf_mtf_and_sampling.md",
+      "id": "diffraction"
     },
     {
-      "id": "aberrations",
       "title": "第十三章：球差、彗差、像散、场曲、畸变与色差",
-      "file": "13_aberrations_and_field_behavior.md"
+      "file": "13_aberrations_and_field_behavior.md",
+      "id": "aberrations"
     },
     {
-      "id": "optical-materials",
       "title": "第十四章：玻璃、树脂、萤石与低色散材料",
-      "file": "14_optical_materials_glass_resin_and_fluorite.md"
+      "file": "14_optical_materials_glass_resin_and_fluorite.md",
+      "id": "optical-materials"
     },
     {
-      "id": "optical-elements",
       "title": "第十五章：非球面、Fresnel、PF/DO 与镀膜",
-      "file": "15_aspheres_fresnel_diffractive_optics_and_coatings.md"
+      "file": "15_aspheres_fresnel_diffractive_optics_and_coatings.md",
+      "id": "optical-elements"
     },
     {
-      "id": "lens-architectures",
       "title": "第十六章：镜头结构、对焦、变焦、防抖与远心性",
-      "file": "16_lens_architectures_focus_zoom_and_stabilization.md"
+      "file": "16_lens_architectures_focus_zoom_and_stabilization.md",
+      "id": "lens-architectures"
     },
     {
-      "id": "system-testing",
       "title": "第十七章：怎样读 MTF、测试镜头并分析整套成像系统",
-      "file": "17_lens_testing_and_system_analysis.md"
+      "file": "17_lens_testing_and_system_analysis.md",
+      "id": "system-testing"
     },
     {
-      "id": "lens-engineering",
       "title": "第十八章：镜头尺寸、近摄附件与对焦驱动",
-      "file": "18_lens_size_accessories_and_focus_drives.md"
+      "file": "18_lens_size_accessories_and_focus_drives.md",
+      "id": "lens-engineering"
     },
     {
-      "id": "appendix-a",
       "title": "附录 A：概率、Fourier 变换与单位",
-      "file": "A_probability_fourier_and_units.md"
+      "file": "A_probability_fourier_and_units.md",
+      "id": "appendix-a"
     },
     {
-      "id": "appendix-b",
       "title": "附录 B：常用计算表与换算",
-      "file": "B_calculation_reference.md"
+      "file": "B_calculation_reference.md",
+      "id": "appendix-b"
     },
     {
-      "id": "notation",
       "title": "符号与约定",
-      "file": "NOTATION.md"
+      "file": "NOTATION.md",
+      "id": "notation"
     },
     {
-      "id": "solutions",
       "title": "摄影成像科学答案手册",
-      "file": "SOLUTIONS.md"
+      "file": "SOLUTIONS.md",
+      "id": "solutions"
     },
     {
-      "id": "terms",
       "title": "术语索引",
-      "file": "TERM_INDEX.md"
+      "file": "TERM_INDEX.md",
+      "id": "terms"
     },
     {
-      "id": "sources",
       "title": "资料源",
-      "file": "SOURCES.md"
+      "file": "SOURCES.md",
+      "id": "sources"
     },
     {
-      "id": "source-notes",
       "title": "逐章来源注释",
-      "file": "CHAPTER_SOURCE_NOTES.md"
+      "file": "CHAPTER_SOURCE_NOTES.md",
+      "id": "source-notes"
     }
   ],
   "components": {
     "light-timing": {
-      "entry": "interactives/light-timing/index.js"
+      "entry": "interactives/light-timing/index.js",
+      "props": {}
     },
     "optical-lowpass": {
-      "entry": "interactives/optical-lowpass/index.js"
+      "entry": "interactives/optical-lowpass/index.js",
+      "props": {}
     },
     "cover-glass": {
-      "entry": "interactives/cover-glass/index.js"
+      "entry": "interactives/cover-glass/index.js",
+      "props": {}
     },
     "subpixel": {
-      "entry": "interactives/subpixel/index.js"
+      "entry": "interactives/subpixel/index.js",
+      "props": {}
     },
     "ghost": {
-      "entry": "interactives/ghost/index.js"
+      "entry": "interactives/ghost/index.js",
+      "props": {}
     },
     "defocus": {
-      "entry": "interactives/defocus/index.js"
+      "entry": "interactives/defocus/index.js",
+      "props": {}
     },
     "noise": {
       "entry": "interactives/noise/index.js",
@@ -164,85 +174,112 @@
       }
     },
     "focus": {
-      "entry": "interactives/focus/index.js"
+      "entry": "interactives/focus/index.js",
+      "props": {}
     },
     "sampling": {
-      "entry": "interactives/sampling/index.js"
+      "entry": "interactives/sampling/index.js",
+      "props": {}
     },
     "mtf": {
-      "entry": "interactives/mtf/index.js"
+      "entry": "interactives/mtf/index.js",
+      "props": {}
     },
     "field": {
-      "entry": "interactives/field/index.js"
+      "entry": "interactives/field/index.js",
+      "props": {}
     },
     "readout": {
-      "entry": "interactives/readout/index.js"
+      "entry": "interactives/readout/index.js",
+      "props": {}
     },
     "shutter": {
-      "entry": "interactives/shutter/index.js"
+      "entry": "interactives/shutter/index.js",
+      "props": {}
     },
     "encoding": {
-      "entry": "interactives/encoding/index.js"
+      "entry": "interactives/encoding/index.js",
+      "props": {}
     },
     "shutter-timing": {
-      "entry": "interactives/shutter/timing.js"
+      "entry": "interactives/shutter/timing.js",
+      "props": {}
     },
     "hdr": {
-      "entry": "interactives/hdr/index.js"
+      "entry": "interactives/hdr/index.js",
+      "props": {}
     },
     "edge": {
-      "entry": "interactives/edge/index.js"
+      "entry": "interactives/edge/index.js",
+      "props": {}
     },
     "pixel": {
-      "entry": "interactives/pixel/index.js"
+      "entry": "interactives/pixel/index.js",
+      "props": {}
     },
     "achromat": {
-      "entry": "interactives/achromat/index.js"
+      "entry": "interactives/achromat/index.js",
+      "props": {}
     },
     "coating": {
-      "entry": "interactives/coating/index.js"
+      "entry": "interactives/coating/index.js",
+      "props": {}
     },
     "flatfield": {
-      "entry": "interactives/flatfield/index.js"
+      "entry": "interactives/flatfield/index.js",
+      "props": {}
     },
     "bayer": {
-      "entry": "interactives/bayer/index.js"
+      "entry": "interactives/bayer/index.js",
+      "props": {}
     },
     "pf": {
-      "entry": "interactives/pf/index.js"
+      "entry": "interactives/pf/index.js",
+      "props": {}
     },
     "paraxial": {
-      "entry": "interactives/paraxial/index.js"
+      "entry": "interactives/paraxial/index.js",
+      "props": {}
     },
     "zoom": {
-      "entry": "interactives/zoom/index.js"
+      "entry": "interactives/zoom/index.js",
+      "props": {}
     },
     "stabilization": {
-      "entry": "interactives/stabilization/index.js"
+      "entry": "interactives/stabilization/index.js",
+      "props": {}
     },
     "telecentric": {
-      "entry": "interactives/telecentric/index.js"
+      "entry": "interactives/telecentric/index.js",
+      "props": {}
     },
     "floating": {
-      "entry": "interactives/floating/index.js"
+      "entry": "interactives/floating/index.js",
+      "props": {}
     },
     "dof": {
-      "entry": "interactives/dof/index.js"
+      "entry": "interactives/dof/index.js",
+      "props": {}
     },
     "exposure": {
-      "entry": "interactives/exposure/index.js"
+      "entry": "interactives/exposure/index.js",
+      "props": {}
     },
     "iso": {
-      "entry": "interactives/iso/index.js"
+      "entry": "interactives/iso/index.js",
+      "props": {}
     },
     "raw": {
-      "entry": "interactives/raw/index.js"
+      "entry": "interactives/raw/index.js",
+      "props": {}
     },
     "pupil": {
-      "entry": "interactives/pupil/index.js"
+      "entry": "interactives/pupil/index.js",
+      "props": {}
     },
     "wavefront": {
-      "entry": "interactives/wavefront/index.js"
+      "entry": "interactives/wavefront/index.js",
+      "props": {}
     },
     "spectrum": {
       "entry": "interactives/spectrum/index.js",
@@ -253,159 +290,321 @@
       "props": {}
     },
     "counting": {
-      "entry": "interactives/counting/index.js"
+      "entry": "interactives/counting/index.js",
+      "props": {}
     },
     "ramp-adc": {
-      "entry": "interactives/ramp-adc/index.js"
+      "entry": "interactives/ramp-adc/index.js",
+      "props": {}
     },
     "dual-readout": {
-      "entry": "interactives/dual-readout/index.js"
+      "entry": "interactives/dual-readout/index.js",
+      "props": {}
     },
     "metamerism": {
-      "entry": "interactives/metamerism/index.js"
+      "entry": "interactives/metamerism/index.js",
+      "props": {}
     },
     "registration2d": {
-      "entry": "interactives/registration2d/index.js"
+      "entry": "interactives/registration2d/index.js",
+      "props": {}
     },
     "sensor-stack": {
-      "entry": "interactives/sensor-stack/index.js"
+      "entry": "interactives/sensor-stack/index.js",
+      "props": {}
     },
     "offaxis": {
-      "entry": "interactives/offaxis/index.js"
+      "entry": "interactives/offaxis/index.js",
+      "props": {}
     },
     "apertures": {
-      "entry": "interactives/apertures/index.js"
+      "entry": "interactives/apertures/index.js",
+      "props": {}
     },
     "oblique-coating": {
-      "entry": "interactives/oblique-coating/index.js"
+      "entry": "interactives/oblique-coating/index.js",
+      "props": {}
     },
     "adc-errors": {
-      "entry": "interactives/adc-errors/index.js"
+      "entry": "interactives/adc-errors/index.js",
+      "props": {}
     },
     "white-balance": {
-      "entry": "interactives/white-balance/index.js"
+      "entry": "interactives/white-balance/index.js",
+      "props": {}
     },
     "ei-monitor": {
-      "entry": "interactives/ei-monitor/index.js"
+      "entry": "interactives/ei-monitor/index.js",
+      "props": {}
     },
     "signal-chain": {
-      "entry": "interactives/signal-chain/index.js"
+      "entry": "interactives/signal-chain/index.js",
+      "props": {}
     },
     "absorption": {
-      "entry": "interactives/absorption/index.js"
+      "entry": "interactives/absorption/index.js",
+      "props": {}
     },
     "calibration-drift": {
-      "entry": "interactives/calibration-drift/index.js"
+      "entry": "interactives/calibration-drift/index.js",
+      "props": {}
     },
     "demosaic-noise": {
-      "entry": "interactives/demosaic-noise/index.js"
+      "entry": "interactives/demosaic-noise/index.js",
+      "props": {}
     },
     "local-motion": {
-      "entry": "interactives/local-motion/index.js"
+      "entry": "interactives/local-motion/index.js",
+      "props": {}
     },
     "tone-map": {
-      "entry": "interactives/tone-map/index.js"
+      "entry": "interactives/tone-map/index.js",
+      "props": {}
     },
     "dng-inspector": {
-      "entry": "interactives/dng-inspector/index.js"
+      "entry": "interactives/dng-inspector/index.js",
+      "props": {}
     },
     "thick-lens": {
-      "entry": "interactives/thick-lens/index.js"
+      "entry": "interactives/thick-lens/index.js",
+      "props": {}
     },
     "focus-survey": {
-      "entry": "interactives/focus-survey/index.js"
+      "entry": "interactives/focus-survey/index.js",
+      "props": {}
     },
     "chromatic-focus": {
-      "entry": "interactives/chromatic-focus/index.js"
+      "entry": "interactives/chromatic-focus/index.js",
+      "props": {}
     },
     "distortion": {
-      "entry": "interactives/distortion/index.js"
+      "entry": "interactives/distortion/index.js",
+      "props": {}
     },
     "thermal-focus": {
-      "entry": "interactives/thermal-focus/index.js"
+      "entry": "interactives/thermal-focus/index.js",
+      "props": {}
     },
     "asphere": {
-      "entry": "interactives/asphere/index.js"
+      "entry": "interactives/asphere/index.js",
+      "props": {}
     },
     "unit-calculator": {
-      "entry": "interactives/unit-calculator/index.js"
+      "entry": "interactives/unit-calculator/index.js",
+      "props": {}
     },
     "psf-image": {
-      "entry": "interactives/psf-image/index.js"
+      "entry": "interactives/psf-image/index.js",
+      "props": {}
     },
     "capture-scene": {
-      "entry": "interactives/capture-scene/index.js"
+      "entry": "interactives/capture-scene/index.js",
+      "props": {}
     },
     "repeatability": {
-      "entry": "interactives/repeatability/index.js"
+      "entry": "interactives/repeatability/index.js",
+      "props": {}
     },
     "column-stripes": {
-      "entry": "interactives/column-stripes/index.js"
+      "entry": "interactives/column-stripes/index.js",
+      "props": {}
     },
     "ptc-repeat": {
-      "entry": "interactives/ptc-repeat/index.js"
+      "entry": "interactives/ptc-repeat/index.js",
+      "props": {}
     },
     "bayer-texture": {
-      "entry": "interactives/bayer-texture/index.js"
+      "entry": "interactives/bayer-texture/index.js",
+      "props": {}
     },
     "lens-layouts": {
-      "entry": "interactives/lens-layouts/index.js"
+      "entry": "interactives/lens-layouts/index.js",
+      "props": {}
     },
     "pupil-size": {
-      "entry": "interactives/pupil-size/index.js"
+      "entry": "interactives/pupil-size/index.js",
+      "props": {}
     },
     "optical-accessories": {
-      "entry": "interactives/optical-accessories/index.js"
+      "entry": "interactives/optical-accessories/index.js",
+      "props": {}
     },
     "digital-framing": {
-      "entry": "interactives/digital-framing/index.js"
+      "entry": "interactives/digital-framing/index.js",
+      "props": {}
     },
     "veiling-flare": {
-      "entry": "interactives/veiling-flare/index.js"
+      "entry": "interactives/veiling-flare/index.js",
+      "props": {}
     },
     "focus-drives": {
-      "entry": "interactives/focus-drives/index.js"
+      "entry": "interactives/focus-drives/index.js",
+      "props": {}
     },
     "lens-motion": {
-      "entry": "interactives/lens-motion/index.js"
+      "entry": "interactives/lens-motion/index.js",
+      "props": {}
     },
     "lens-atlas": {
-      "entry": "interactives/lens-atlas/index.js"
+      "entry": "interactives/lens-atlas/index.js",
+      "props": {}
     },
     "autofocus": {
-      "entry": "interactives/autofocus/index.js"
+      "entry": "interactives/autofocus/index.js",
+      "props": {}
     },
     "cds-spectrum": {
-      "entry": "interactives/cds-spectrum/index.js"
+      "entry": "interactives/cds-spectrum/index.js",
+      "props": {}
     },
     "dark-sequence": {
-      "entry": "interactives/dark-sequence/index.js"
+      "entry": "interactives/dark-sequence/index.js",
+      "props": {}
     },
     "motion-transfer": {
-      "entry": "interactives/motion-transfer/index.js"
+      "entry": "interactives/motion-transfer/index.js",
+      "props": {}
     },
     "offaxis-bokeh": {
-      "entry": "interactives/offaxis-bokeh/index.js"
+      "entry": "interactives/offaxis-bokeh/index.js",
+      "props": {}
     },
     "parallax": {
-      "entry": "interactives/parallax/index.js"
+      "entry": "interactives/parallax/index.js",
+      "props": {}
     },
     "rotating-shutter": {
-      "entry": "interactives/rotating-shutter/index.js"
+      "entry": "interactives/rotating-shutter/index.js",
+      "props": {}
     },
     "sharpening": {
-      "entry": "interactives/sharpening/index.js"
+      "entry": "interactives/sharpening/index.js",
+      "props": {}
     },
     "starburst": {
-      "entry": "interactives/starburst/index.js"
+      "entry": "interactives/starburst/index.js",
+      "props": {}
     }
   },
   "source": {
     "repository": "https://github.com/glenzli/curio",
     "path": "books/photographic-imaging-science"
   },
-  "license": {
-    "name": "CC BY-NC-ND 4.0",
-    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  "locales": {
+    "en": {
+      "label": "English",
+      "title": "Photographic Imaging Science",
+      "description": "A textbook on how cameras turn light into images, from radiometry and CMOS readout to noise, color, RAW, and lens design. Eighteen chapters pair derivations and worked examples with interactive experiments, ray diagrams, and reference results.",
+      "cover": {
+        "src": "locales/en/cover.png",
+        "alt": "Lens cross-section, light rays, and a CMOS sensor"
+      },
+      "chapters": {
+        "preface": {
+          "file": "locales/en/00_preface_scope_and_measurement.md",
+          "title": "Preface. From Exposure to Image"
+        },
+        "radiometry": {
+          "file": "locales/en/01_radiometry_aperture_and_exposure.md",
+          "title": "Chapter 1. Radiometry, Aperture, and Exposure"
+        },
+        "photons": {
+          "file": "locales/en/02_photons_silicon_and_pixels.md",
+          "title": "Chapter 2. From Photons to Electrons in Silicon Pixels"
+        },
+        "cmos": {
+          "file": "locales/en/03_cmos_pixels_readout_and_adc.md",
+          "title": "Chapter 3. CMOS Pixels, the Readout Chain, and Analog-to-Digital Conversion"
+        },
+        "noise": {
+          "file": "locales/en/04_noise_snr_full_well_and_dynamic_range.md",
+          "title": "Chapter 4. Noise, SNR, Full Well, and Dynamic Range"
+        },
+        "iso": {
+          "file": "locales/en/05_iso_exposure_index_and_gain.md",
+          "title": "Chapter 5. ISO, Exposure Index, Gain, and Dual Native ISO"
+        },
+        "sensor-architectures": {
+          "file": "locales/en/06_shutters_bsi_stacking_and_curved_sensors.md",
+          "title": "Chapter 6. Rolling and Global Shutters, Backside Illumination, Stacking, and Curved Sensors"
+        },
+        "color-sampling": {
+          "file": "locales/en/07_color_filter_sampling_and_demosaicing.md",
+          "title": "Chapter 7. Color Filter Arrays, Sampling, Demosaicing, and Color Matrices"
+        },
+        "hdr": {
+          "file": "locales/en/08_computational_exposure_and_hdr.md",
+          "title": "Chapter 8. Exposure Bracketing, Multiframe Noise Reduction, and Modern HDR Fusion"
+        },
+        "transfer-curves": {
+          "file": "locales/en/09_gamma_log_exposure_index_and_display.md",
+          "title": "Chapter 9. Gamma, Log, Exposure Index, and Display Transforms"
+        },
+        "raw": {
+          "file": "locales/en/10_still_raw_video_raw_and_compression.md",
+          "title": "Chapter 10. Still RAW, Video RAW, Compression, and Metadata"
+        },
+        "geometrical-optics": {
+          "file": "locales/en/11_geometrical_optics_and_paraxial_systems.md",
+          "title": "Chapter 11. Geometrical Optics, Paraxial Matrices, and Basic Lens Parameters"
+        },
+        "diffraction": {
+          "file": "locales/en/12_diffraction_psf_otf_mtf_and_sampling.md",
+          "title": "Chapter 12. Diffraction, PSF, OTF, MTF, and Sampling"
+        },
+        "aberrations": {
+          "file": "locales/en/13_aberrations_and_field_behavior.md",
+          "title": "Chapter 13. Spherical Aberration, Coma, Astigmatism, Field Curvature, Distortion, and Chromatic Aberration"
+        },
+        "optical-materials": {
+          "file": "locales/en/14_optical_materials_glass_resin_and_fluorite.md",
+          "title": "Chapter 14. Glass, Resin, Fluorite, and Low-Dispersion Materials"
+        },
+        "optical-elements": {
+          "file": "locales/en/15_aspheres_fresnel_diffractive_optics_and_coatings.md",
+          "title": "Chapter 15. Aspheres, Fresnel Lenses, PF and DO Elements, and Coatings"
+        },
+        "lens-architectures": {
+          "file": "locales/en/16_lens_architectures_focus_zoom_and_stabilization.md",
+          "title": "Chapter 16. Lens Architectures, Focus, Zoom, Stabilization, and Telecentricity"
+        },
+        "system-testing": {
+          "file": "locales/en/17_lens_testing_and_system_analysis.md",
+          "title": "Chapter 17. Reading MTF Charts, Testing Lenses, and Analyzing Imaging Systems"
+        },
+        "lens-engineering": {
+          "file": "locales/en/18_lens_size_accessories_and_focus_drives.md",
+          "title": "Chapter 18. Lens Size, Close-Up Accessories, and Focus Drives"
+        },
+        "appendix-a": {
+          "file": "locales/en/A_probability_fourier_and_units.md",
+          "title": "Appendix A. Probability, Fourier Transforms, and Units"
+        },
+        "appendix-b": {
+          "file": "locales/en/B_calculation_reference.md",
+          "title": "Appendix B. Calculation Reference"
+        },
+        "notation": {
+          "file": "locales/en/NOTATION.md",
+          "title": "Notation and Conventions"
+        },
+        "solutions": {
+          "file": "locales/en/SOLUTIONS.md",
+          "title": "Solutions to the Exercises"
+        },
+        "terms": {
+          "file": "locales/en/TERM_INDEX.md",
+          "title": "Glossary"
+        },
+        "sources": {
+          "file": "locales/en/SOURCES.md",
+          "title": "Sources"
+        },
+        "source-notes": {
+          "file": "locales/en/CHAPTER_SOURCE_NOTES.md",
+          "title": "Source Notes by Chapter"
+        }
+      }
+    }
   }
 }

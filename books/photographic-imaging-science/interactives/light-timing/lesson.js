@@ -80,7 +80,7 @@ export const spec = {
           isFlash ? '闪光与本行窗口的交集' : '窗口内累计PWM导通时间'],
         ['独立积分最大差', m.referenceError.toExponential(2), '曝光量单位E_ref·ms，129行核对'],
       ],
-      reading: readout + ' 取样行框与曲线标记对应同一位置。',
+      reading: `${readout} 取样行框与曲线标记对应同一位置。`,
     };
   },
 };

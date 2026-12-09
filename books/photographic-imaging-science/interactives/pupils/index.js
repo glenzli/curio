@@ -1,3 +1,4 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { migrateStageProgress, experiment } from "../common/ui.js";
 import { replay } from "../common/replay.js";
 import { pupils } from "./model.js";
@@ -10,7 +11,7 @@ const nature = {
   infinity: "无穷远",
   direct: "光阑本身",
 };
-export function mount({ element, signal, session }) {
+function mount({ element, signal, session }) {
   return experiment({
     version: 2,
     migrate: (saved) => migrateStageProgress(saved, [0, 10, 35, 60, 85], 4),
@@ -206,3 +207,6 @@ export function mount({ element, signal, session }) {
       }),
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

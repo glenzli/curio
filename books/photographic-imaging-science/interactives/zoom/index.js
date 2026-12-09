@@ -1,3 +1,4 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { thinGroup } from "../common/optics-drawing.js";
 import { experiment, plot, legend } from "../common/ui.js";
 import { zoomSystem, compensationTruth, SENSOR } from "./model.js";
@@ -34,7 +35,7 @@ export function rayDiagram(m) {
   out += `<text x="260" y="267" text-anchor="middle">轴向位置 z / mm</text>`;
   return `<svg role="img" aria-label="三组变焦光线与固定在200毫米的像面" viewBox="0 0 520 275">${out}</svg>`;
 }
-export function mount({ element, signal, session }) {
+function mount({ element, signal, session }) {
   const design = Array.from({ length: 121 }, (_, i) => {
     const v = 10 + i * 0.5;
     return [v, compensationTruth(v)[0]];
@@ -86,7 +87,7 @@ export function mount({ element, signal, session }) {
     update(root, state) {
       const m = zoomSystem(state),
         p = m.active;
-      root.querySelector('input[aria-label="手动补偿组位置"]').disabled =
+      root.querySelector('input[data-control-key="compensator"]').disabled =
         !!state.auto;
       [...root.querySelectorAll(".actions button")][0].textContent = state.auto
         ? "锁住补偿组"
@@ -164,3 +165,6 @@ export function mount({ element, signal, session }) {
     },
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

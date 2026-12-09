@@ -1,3 +1,4 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { experiment } from "../common/ui.js";
 import { V0, stages, pixelState, repeatedReads } from "./model.js";
 import { playback } from "./playback.js";
@@ -76,7 +77,7 @@ function noisePlot(samples, budget) {
   return svg("固定电荷重复读出的单次估计与 CDS 误差", content, 184);
 }
 
-export function mount({ element, signal, session }) {
+function mount({ element, signal, session }) {
   let cachedKey = "",
     samples = [];
   return experiment({
@@ -171,7 +172,7 @@ export function mount({ element, signal, session }) {
         `${s.stage + 1} / 6 · ${stage.name}`;
       root.querySelector("[data-detail]").textContent = stage.detail;
       for (const button of root.querySelectorAll(".actions button")) {
-        if (button.textContent === `${s.stage + 1} ${stage.name}`)
+        if (button.dataset.preset === `${s.stage + 1} ${stage.name}`)
           button.setAttribute("aria-current", "step");
         else button.removeAttribute("aria-current");
       }
@@ -227,3 +228,6 @@ export function mount({ element, signal, session }) {
     setup: (context) => playback({ ...context, element, signal }),
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

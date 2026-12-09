@@ -1,3 +1,4 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { migrateStageProgress, experiment } from "../common/ui.js";
 import { replay } from "../common/replay.js";
 import { illumination } from "./model.js";
@@ -8,7 +9,7 @@ const stages = [
   "像面接收光还要乘一个入射余弦cosθ。",
   "三个因子相乘得到cos⁴θ；有限出瞳另外逐面积元积分。",
 ];
-export function mount({ element, signal, session }) {
+function mount({ element, signal, session }) {
   let key, curveKey, m, data;
   return experiment({
     version: 2,
@@ -146,3 +147,6 @@ export function mount({ element, signal, session }) {
       }),
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

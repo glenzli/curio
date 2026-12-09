@@ -1,3 +1,4 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { experiment } from "../common/ui.js";
 import { replay } from "../common/replay.js";
 import {
@@ -14,7 +15,7 @@ const yes = (v) => (v ? "是" : "否"),
     pixel: "电子信号送往前侧像素电路",
     output: "同片读出，或跨互连送往独立逻辑",
   };
-export function mount({ element, signal, session }) {
+function mount({ element, signal, session }) {
   return experiment({
     element,
     signal,
@@ -128,3 +129,6 @@ export function mount({ element, signal, session }) {
       }),
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

@@ -1,3 +1,4 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { experiment } from "../common/ui.js";
 import { replay } from "../common/replay.js";
 import {
@@ -45,7 +46,7 @@ function draw(canvas, values, reference = null, points = null) {
     );
   }
 }
-export function mount({ element, signal, session }) {
+function mount({ element, signal, session }) {
   let cacheKey, frames, result, truth, truthScore;
   return experiment({
     element,
@@ -281,3 +282,6 @@ export function mount({ element, signal, session }) {
       }),
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

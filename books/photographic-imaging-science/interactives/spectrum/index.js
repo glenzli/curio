@@ -1,8 +1,9 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import {experiment} from '../common/ui.js';
 import {parameters,spectralAt,pupilIntegral,independentPsf,linePsf} from './model.js';
 import {spectrumFigures} from './figures.js';
 const complex=z=>(Math.abs(z[0])<1e-12?0:z[0]).toFixed(4)+(z[1]<-1e-12?' − ':' + ')+(Math.abs(z[1])<1e-12?0:Math.abs(z[1])).toFixed(4)+'i';
-export function mount({element,signal,session}) {
+function mount({element,signal,session}) {
  return experiment({element,signal,session,kicker:'第十二章 · 双波长非相干成像',title:'两条谱线的点像与复 OTF',intro:'分别绘制两条谱线，再按探测信号权重合成。B谱线的像点位置可调；各曲线使用同一像面坐标和空间频率。',
  controls:[
   {key:'fNumber',label:'光圈 f 数',min:2,max:16,step:.5,value:8,format:v=>'f/'+v},
@@ -33,3 +34,6 @@ export function mount({element,signal,session}) {
  }
  });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

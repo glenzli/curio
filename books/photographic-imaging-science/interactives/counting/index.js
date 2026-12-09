@@ -1,3 +1,4 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { experiment } from "../common/ui.js";
 import { replay } from "../common/replay.js";
 import {
@@ -13,7 +14,7 @@ import {
   collected,
 } from "./figures.js";
 const fixed = (x) => x.toFixed(3);
-export function mount({ element, signal, session }) {
+function mount({ element, signal, session }) {
   let cacheKey, data;
   return experiment({
     element,
@@ -140,10 +141,10 @@ export function mount({ element, signal, session }) {
       root.querySelector("[data-truth]").textContent =
         `独立真值对照：条件期望/全方差给出均值 ${fixed(t.mean)}、方差 ${fixed(t.variance)}；逐项求和精确PMF得到 ${data.pmfMean.toFixed(9)}、${data.pmfVariance.toFixed(9)}。Poisson分布用递推，二项分布用Bernoulli卷积；观测统计只读取事件计数。`;
       for (const b of root.querySelectorAll(".actions button"))
-        if (["Poisson入射", "固定入射数"].includes(b.textContent))
+        if (["Poisson入射", "固定入射数"].includes(b.dataset.preset))
           b.setAttribute(
             "aria-pressed",
-            String((b.textContent === "固定入射数") === (p.mode === "fixed")),
+            String((b.dataset.preset === "固定入射数") === (p.mode === "fixed")),
           );
     },
     setup: ({ root, state, render }) =>
@@ -159,3 +160,6 @@ export function mount({ element, signal, session }) {
       }),
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

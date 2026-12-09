@@ -33,6 +33,21 @@ async function loadFont(record, directory) {
 }
 
 function outlinedLine(text, font, settings, width) {
+  if (Array.isArray(settings.lines)) {
+    if (settings.lines.join(' ') !== text || !Number.isFinite(settings.lineGap) || settings.lineGap < 0) {
+      throw new Error('Cover lines must reproduce the title and have a nonnegative gap');
+    }
+    const lines = settings.lines.map((line, index) => outlinedLine(line, font, {
+      ...settings, lines: undefined,
+      baseline: settings.baseline + index * (settings.fontSize + settings.lineGap)
+    }, width));
+    return {
+      fontSize: Math.min(...lines.map((line) => line.fontSize)),
+      left: Math.min(...lines.map((line) => line.left)),
+      baseline: settings.baseline,
+      svg: `<g aria-label="${xml(text)}">${lines.map((line) => line.svg).join('')}</g>`
+    };
+  }
   if (settings.direction === 'vertical') {
     const step = settings.fontSize + settings.lineGap;
     const lines = [...text].map((character, index) => outlinedLine(character, font, {
@@ -98,12 +113,13 @@ async function main() {
     art: { type: 'string', default: path.join(root, 'artwork-v2.png') },
     book: { type: 'string', default: path.join(root, '..', 'book.json') },
     layout: { type: 'string', default: path.join(root, 'cover-layout.json') },
+    language: { type: 'string' },
     'font-dir': { type: 'string' },
     out: { type: 'string', default: path.join(root, 'out', 'candidate') },
     help: { type: 'boolean' }
   } });
   if (values.help) {
-    console.log('node build-cover.mjs --font-dir DIRECTORY [--art PNG] [--book book.json] [--layout JSON] [--out DIRECTORY]');
+    console.log('node build-cover.mjs --font-dir DIRECTORY [--art PNG] [--book book.json] [--language en] [--layout JSON] [--out DIRECTORY]');
     return;
   }
   if (!values['font-dir']) throw new Error('Provide --font-dir with the local font directory; font files are not bundled with the manuscript');
@@ -114,7 +130,9 @@ async function main() {
   const out = path.resolve(values.out);
   const bookBytes = await readFile(bookPath);
   const book = JSON.parse(bookBytes);
-  const title = textField(book.title, 'title');
+  const edition = values.language ? book.locales?.[values.language] : book;
+  if (!edition) throw new Error(`Unknown cover language: ${values.language}`);
+  const title = textField(edition.title, 'title');
   const author = textField(book.author, 'author');
   const art = await readFile(artPath);
   if (art.subarray(0, 8).toString('hex') !== '89504e470d0a1a0a' || art.length < 24) throw new Error('Artwork must be a PNG');

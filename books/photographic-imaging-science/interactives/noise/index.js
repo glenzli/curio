@@ -1,9 +1,10 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { noiseBudget, randomGenerator, samplePixel } from "./model.js";
 import { createControl, controlStyle } from "../common/controls.js";
 
 const css = `:host{display:block;color:var(--text,#232b2a);font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}*{box-sizing:border-box}.lab{padding:25px}.eyebrow{font-size:10px;letter-spacing:.14em;color:var(--accent,#2f6251);margin:0 0 8px}h3{font-size:20px;line-height:1.4;letter-spacing:-.03em;font-weight:600;margin:0}.intro{font-size:12px;line-height:1.8;color:var(--muted,#77817c);margin:10px 0 23px}.images{display:grid;grid-template-columns:1fr 1fr;gap:13px}figure{margin:0}canvas{width:100%;height:auto;display:block;border-radius:5px;image-rendering:pixelated;background:#777}figcaption{display:flex;justify-content:space-between;gap:5px;margin:8px 0 0;font-size:10px;color:var(--muted,#77817c)}.controls{display:grid;grid-template-columns:1fr 1fr;gap:18px 25px;margin:26px 0 22px}.control label{font-size:11px;display:flex;justify-content:space-between;gap:8px;margin-bottom:8px}.control output{color:var(--accent,#2f6251);font-variant-numeric:tabular-nums}input{width:100%;margin:0;accent-color:var(--accent,#2f6251);cursor:pointer}input:focus-visible,button:focus-visible{outline:2px solid var(--accent,#2f6251);outline-offset:3px}.stats{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line,#e2e5de);padding:17px 0;gap:12px}.stat small{display:block;color:var(--muted,#77817c);font-size:10px;margin-bottom:6px}.stat strong{font-size:23px;line-height:1.2;font-weight:550;font-variant-numeric:tabular-nums}.stat span{font-size:10px;color:var(--muted,#77817c);margin-left:5px}.formula{font-family:ui-monospace,monospace;font-size:11px;overflow-x:auto;white-space:nowrap;padding:17px 0 8px;color:var(--accent,#2f6251)}.interpretation{font-size:12px;line-height:1.9;margin:6px 0 17px}.foot{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:10px;color:var(--muted,#77817c)}button{background:transparent;border:1px solid var(--line,#e2e5de);color:inherit;padding:6px 10px;border-radius:4px;font:inherit;font-size:10px;cursor:pointer;white-space:nowrap}.notes{font-size:10px;line-height:1.85;color:var(--muted,#77817c);margin:17px 0 0}.seed{font-family:ui-monospace,monospace}@media(max-width:540px){.lab{padding:18px}.controls{gap:17px 18px}.stat strong{font-size:20px}.stat small{font-size:9px}.images{gap:9px}.foot{align-items:flex-start}h3{font-size:18px}}`;
 
-export function mount({ element, props = {}, signal, session }) {
+function mount({ element, props = {}, signal, session }) {
   const shadow = element.attachShadow({ mode: "open" });
   const events = new AbortController();
   signal.addEventListener("abort", () => events.abort(), { once: true });
@@ -201,3 +202,6 @@ export function mount({ element, props = {}, signal, session }) {
     shadow.replaceChildren();
   };
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

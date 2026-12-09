@@ -1,3 +1,4 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { experiment } from "../common/ui.js";
 import { replay } from "../common/replay.js";
 import { parameters, coatingBudget, bareTruth } from "./model.js";
@@ -8,7 +9,7 @@ import {
   reflectanceFigure,
 } from "./figures.js";
 const pct = (v) => (100 * v).toFixed(5) + "%";
-export function mount({ element, signal, session }) {
+function mount({ element, signal, session }) {
   let angleKey, spectrumKey, angularData, spectralData;
   return experiment({
     element,
@@ -215,3 +216,6 @@ export function mount({ element, signal, session }) {
       }),
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

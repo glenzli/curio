@@ -1,3 +1,4 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { experiment, plot, points, legend } from "../common/ui.js";
 import { analyze, gaussianCDF, gaussianMTF, SIZE, RADIUS } from "./model.js";
 
@@ -220,7 +221,7 @@ function projectionChart(result, state, stage) {
   return responseChart(result, state, stage - 1);
 }
 
-export function mount({ element, signal, session }) {
+function mount({ element, signal, session }) {
   let cachedKey, result;
   return experiment({
     element,
@@ -491,3 +492,6 @@ export function mount({ element, signal, session }) {
     },
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

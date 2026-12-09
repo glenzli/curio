@@ -1,3 +1,4 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { thinGroup } from "../common/optics-drawing.js";
 import { experiment, plot, legend } from "../common/ui.js";
 import { relaySystem, relayTruth, F1, F2, STOP_RADIUS } from "./model.js";
@@ -40,7 +41,7 @@ export function diagram(p, m) {
   out += `<text x="260" y="270" text-anchor="middle">轴向位置 z / mm · 第一组位于0</text>`;
   return `<svg role="img" aria-label="两透镜、光阑、主光线及边缘光线构成的远心光路" viewBox="0 0 520 280">${out}</svg>`;
 }
-export function mount({ element, signal, session }) {
+function mount({ element, signal, session }) {
   return experiment({
     element,
     signal,
@@ -206,3 +207,6 @@ export function mount({ element, signal, session }) {
     },
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

@@ -1,3 +1,4 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { experiment } from "../common/ui.js";
 import {
   CHANNELS,
@@ -56,7 +57,7 @@ function lattice(channel) {
   return `<svg role="img" aria-label="RGGB 格点中选中的 ${channel} 通道位置" viewBox="0 0 256 240">${cells}<text x="128" y="235" text-anchor="middle">原始像素坐标；每格间距为 1</text></svg>`;
 }
 
-export function mount({ element, signal, session }) {
+function mount({ element, signal, session }) {
   return experiment({
     element,
     signal,
@@ -246,3 +247,6 @@ export function mount({ element, signal, session }) {
     },
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

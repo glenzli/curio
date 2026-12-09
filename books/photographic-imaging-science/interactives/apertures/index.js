@@ -1,8 +1,9 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { experiment } from "../common/ui.js";
 import { replay } from "../common/replay.js";
 import { apertureBudget } from "./model.js";
 import { rayFigure, maskFigure } from "./figures.js";
-export function mount({ element, signal, session }) {
+function mount({ element, signal, session }) {
   let key, m;
   return experiment({
     element,
@@ -155,3 +156,6 @@ export function mount({ element, signal, session }) {
       }),
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

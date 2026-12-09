@@ -1,7 +1,8 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { tabs } from "../common/tabs.js";
 import { mountLesson } from "../common/lesson.js";
 import { tubeSpec, converterSpec, reverseSpec } from "./lesson.js";
-export function mount(context) {
+function mount(context) {
   return tabs({
     ...context,
     title: "近摄与增距附件",
@@ -12,3 +13,6 @@ export function mount(context) {
     ],
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

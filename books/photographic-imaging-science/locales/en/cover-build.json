@@ -1,0 +1,63 @@
+{
+  "generator": "photographic-imaging-science-cover",
+  "version": 1,
+  "title": "Photographic Imaging Science",
+  "author": "Glen Li",
+  "width": 1024,
+  "height": 1536,
+  "source": {
+    "bookSha256": "d5f17657f76b45f6802780cf9218b39d565090b1661754ce5fdba8f2aec23234",
+    "artworkSha256": "932c1e1f8e29798dff6e038cc633b5ddcf44d03ac746a164682c724179ef1166",
+    "layoutSha256": "18d32427a0a15f0946d8c53bc1f3c030b72c3e71a9ed456402942a7089797112",
+    "scriptSha256": "8c28b9478b1c407fdcdd326560a99e4cffc4276b666f21e86b23f77390998788",
+    "lockSha256": "04b1f3d16407db3a45641bb5384e6d236d99c05a7007e253a395f8b7fb16db99"
+  },
+  "fonts": [
+    {
+      "id": "smiley-sans-oblique",
+      "family": "Smiley Sans Oblique",
+      "version": "Version 2.0.1",
+      "weight": 400,
+      "file": "SmileySans-Oblique.ttf.woff2",
+      "sha256": "731f22973349404b15a88a99ef3b5dd4104c0965c23b7e485c1f11e84fea99e2",
+      "sourceRepository": "https://github.com/glenzli/storybook-co-editor",
+      "sourceCommit": "857bd73165f70f0b90a3e9e1aaa1fbbd87646298",
+      "sourcePath": "app/src/assets/fonts/display/SmileySans-Oblique.ttf.woff2",
+      "fontSize": 96,
+      "left": 223.384,
+      "baseline": 123
+    },
+    {
+      "id": "smiley-sans-oblique",
+      "family": "Smiley Sans Oblique",
+      "version": "Version 2.0.1",
+      "weight": 400,
+      "file": "SmileySans-Oblique.ttf.woff2",
+      "sha256": "731f22973349404b15a88a99ef3b5dd4104c0965c23b7e485c1f11e84fea99e2",
+      "sourceRepository": "https://github.com/glenzli/storybook-co-editor",
+      "sourceCommit": "857bd73165f70f0b90a3e9e1aaa1fbbd87646298",
+      "sourcePath": "app/src/assets/fonts/display/SmileySans-Oblique.ttf.woff2",
+      "fontSize": 36,
+      "left": 461.516,
+      "baseline": 277
+    }
+  ],
+  "renderer": {
+    "fontkit": "2.0.4",
+    "resvg": "2.6.2"
+  },
+  "files": {
+    "cover.svg": {
+      "bytes": 2560391,
+      "sha256": "fdc0ab1ff8b07c747bd790795d3e51f7443a079a0165e663195e91a0d4f1d0bf"
+    },
+    "cover.png": {
+      "bytes": 2410969,
+      "sha256": "65287195a4569d1228ca03b0dc980aba711ce45256f60d528390d46142f91390"
+    },
+    "cover-192.png": {
+      "bytes": 110261,
+      "sha256": "e2c7947833f81854421045b12e3fd2373d882cca6be510aa8e1112525fb3d0c8"
+    }
+  }
+}

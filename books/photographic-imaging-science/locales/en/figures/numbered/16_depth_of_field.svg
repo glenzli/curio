@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" role="img" aria-label="Figure 16.3. Circles of confusion on either side of focus" xml:lang="en">
+<defs>
+<marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L8,3 z" fill="context-stroke" /></marker>
+<marker id="arrow-open" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,3 L0,6" fill="none" stroke="context-stroke" /></marker>
+</defs>
+<rect width="1000" height="600" fill="#fafbfc" />
+<rect x="8" y="8" width="984" height="584" rx="12" fill="#fff" stroke="#e6e9ed" />
+<text x="36.00" y="39.00" fill="#25303b" font-size="25" font-weight="600" text-anchor="start" font-family="Arial, PingFang SC, Hiragino Sans GB, sans-serif">Figure 16.3. Circles of confusion on either side of focus</text>
+<line x1="36.00" y1="60.00" x2="964.00" y2="60.00" stroke="#edf0f4" stroke-width="1" opacity="1.0" />
+<line x1="70.00" y1="300.00" x2="930.00" y2="300.00" stroke="#7a8590" stroke-width="1.5" opacity="1.0" stroke-dasharray="8 6" />
+<ellipse cx="300.00" cy="300.00" rx="25.00" ry="130.00" fill="#e7eff7" stroke="#316fa4" stroke-width="3" opacity="1.0" />
+<line x1="760.00" y1="120.00" x2="760.00" y2="480.00" stroke="#25303b" stroke-width="5" opacity="1.0" />
+<text x="760.00" y="510.00" fill="#25303b" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, PingFang SC, Hiragino Sans GB, sans-serif">Sensor</text>
+<line x1="300.00" y1="205.00" x2="795.00" y2="376.00" stroke="#bd5b54" stroke-width="2.2" opacity="1.0" />
+<line x1="300.00" y1="395.00" x2="795.00" y2="224.00" stroke="#bd5b54" stroke-width="2.2" opacity="1.0" />
+<circle cx="575.00" cy="300.00" r="3.00" fill="#bd5b54" stroke="#bd5b54" stroke-width="2" opacity="1.0" />
+<line x1="760.00" y1="236.09" x2="760.00" y2="363.91" stroke="#bd5b54" stroke-width="5" opacity="1.0" />
+<line x1="752.00" y1="236.09" x2="768.00" y2="236.09" stroke="#bd5b54" stroke-width="3" opacity="1.0" />
+<line x1="752.00" y1="363.91" x2="768.00" y2="363.91" stroke="#bd5b54" stroke-width="3" opacity="1.0" />
+<text x="575.00" y="90.00" fill="#bd5b54" font-size="15" font-weight="400" text-anchor="middle" font-family="Arial, PingFang SC, Hiragino Sans GB, sans-serif">Far object: focus ahead</text>
+<line x1="300.00" y1="205.00" x2="795.00" y2="307.23" stroke="#3c9168" stroke-width="2.2" opacity="1.0" />
+<line x1="300.00" y1="395.00" x2="795.00" y2="292.77" stroke="#3c9168" stroke-width="2.2" opacity="1.0" />
+<circle cx="760.00" cy="300.00" r="3.00" fill="#3c9168" stroke="#3c9168" stroke-width="2" opacity="1.0" />
+<text x="760.00" y="120.00" fill="#3c9168" font-size="15" font-weight="400" text-anchor="middle" font-family="Arial, PingFang SC, Hiragino Sans GB, sans-serif">Focused object: on sensor</text>
+<line x1="300.00" y1="205.00" x2="900.00" y2="300.00" stroke="#316fa4" stroke-width="2.2" opacity="1.0" />
+<line x1="300.00" y1="395.00" x2="900.00" y2="300.00" stroke="#316fa4" stroke-width="2.2" opacity="1.0" />
+<circle cx="900.00" cy="300.00" r="3.00" fill="#316fa4" stroke="#316fa4" stroke-width="2" opacity="1.0" />
+<line x1="760.00" y1="277.83" x2="760.00" y2="322.17" stroke="#316fa4" stroke-width="5" opacity="1.0" />
+<line x1="752.00" y1="277.83" x2="768.00" y2="277.83" stroke="#316fa4" stroke-width="3" opacity="1.0" />
+<line x1="752.00" y1="322.17" x2="768.00" y2="322.17" stroke="#316fa4" stroke-width="3" opacity="1.0" />
+<text x="890.00" y="150.00" fill="#316fa4" font-size="15" font-weight="400" text-anchor="middle" font-family="Arial, PingFang SC, Hiragino Sans GB, sans-serif">Near object: focus behind</text>
+<text x="500.00" y="555.00" fill="#25303b" font-size="20" font-weight="400" text-anchor="middle" font-family="Arial, PingFang SC, Hiragino Sans GB, sans-serif">Depth of field is the range of object distances with blur circles below c₀</text>
+</svg>

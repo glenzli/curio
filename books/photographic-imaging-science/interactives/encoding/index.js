@@ -1,3 +1,4 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { experiment, plot, points, legend } from "../common/ui.js";
 import { encode, quantize, stopSpan, displayByte } from "./model.js";
 
@@ -18,7 +19,7 @@ function ramp(curve, bits) {
   return `<svg role="img" aria-label="${curve} 编码量化后反解并统一显示的暗部渐变" viewBox="0 0 320 40" preserveAspectRatio="none">${strips}</svg>`;
 }
 
-export function mount({ element, signal, session }) {
+function mount({ element, signal, session }) {
   return experiment({
     element,
     signal,
@@ -128,3 +129,6 @@ export function mount({ element, signal, session }) {
     },
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

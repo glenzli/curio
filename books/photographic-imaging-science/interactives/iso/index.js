@@ -1,3 +1,4 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { experiment, plot, legend } from "../common/ui.js";
 import {
   gainMetrics,
@@ -12,7 +13,7 @@ const p = (s) => ({
   reduceExposure: s.reduceExposure ?? false,
   seed: s.seed ?? 20261018,
 });
-export function mount({ element, signal, session }) {
+function mount({ element, signal, session }) {
   return experiment({
     element,
     signal,
@@ -89,8 +90,8 @@ export function mount({ element, signal, session }) {
           "低转换增益 LCG": input.mode === "LCG",
           "高转换增益 HCG": input.mode === "HCG",
         };
-        if (Object.hasOwn(map, button.textContent))
-          button.setAttribute("aria-pressed", String(map[button.textContent]));
+        if (Object.hasOwn(map, button.dataset.preset))
+          button.setAttribute("aria-pressed", String(map[button.dataset.preset]));
       }
       root.querySelector("[data-mode]").textContent =
         `${input.mode}；${input.reduceExposure ? `曝光量缩为基准的1/${input.gain.toFixed(2)}` : "曝光量保持不变"}。实际平均光电子 ${m.mu.toFixed(3)} e⁻。`;
@@ -162,3 +163,6 @@ export function mount({ element, signal, session }) {
     },
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

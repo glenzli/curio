@@ -1,3 +1,4 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { thinGroup } from "../common/optics-drawing.js";
 import { experiment, plot, legend } from "../common/ui.js";
 import { replay } from "../common/replay.js";
@@ -48,7 +49,7 @@ function background(m, label) {
   }
   return `<div class="background"><h4>${label}</h4><svg role="img" aria-label="${label}时固定远景方向的像面标尺" viewBox="0 0 300 100">${s}</svg><p>角尺度 ${mm(m.scale)} / rad<br>相对无穷远 ${percent(m.breathingPercent)}%</p></div>`;
 }
-export function mount({ element, signal, session }) {
+function mount({ element, signal, session }) {
   const trajectory = Array.from({ length: 126 }, (_, i) => {
     const w = i * 0.02,
       p = floatingTruth(w)[0];
@@ -123,18 +124,18 @@ export function mount({ element, signal, session }) {
         rear = focusSystem({ ...state, mode: "rear" }),
         dual = focusSystem({ ...state, mode: "floating" }),
         manual = (state.mode ?? "rear") === "manual";
-      for (const label of ["手动组 2 位置", "手动组 3 位置"])
-        root.querySelector(`input[aria-label="${label}"]`).disabled = !manual;
+      for (const key of ["manualV", "manualC"])
+        root.querySelector(`input[data-control-key="${key}"]`).disabled = !manual;
       const modes = {
         仅后组对焦: "rear",
         两组协同: "floating",
         手动镜组: "manual",
       };
       for (const b of root.querySelectorAll(".actions button"))
-        if (modes[b.textContent])
+        if (modes[b.dataset.preset])
           b.setAttribute(
             "aria-pressed",
-            String((state.mode ?? "rear") === modes[b.textContent]),
+            String((state.mode ?? "rear") === modes[b.dataset.preset]),
           );
       root.querySelector("[data-mode]").textContent = manual
         ? `手动位置：组2 ${mm(m.active.v)}，组3 ${mm(m.active.c)}；下方保留实际离焦。`
@@ -220,3 +221,6 @@ export function mount({ element, signal, session }) {
       }),
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

@@ -1,3 +1,4 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { experiment } from "../common/ui.js";
 import { doublet, glasses, lines, defocusDiameter } from "./model.js";
 
@@ -71,7 +72,7 @@ function focusRegion(m, plane) {
   return svg("四条谱线的光束交点及像面位置", content, 224);
 }
 
-export function mount({ element, signal, session }) {
+function mount({ element, signal, session }) {
   const initial = doublet(),
     solution = initial.solutionRatio;
   return experiment({
@@ -202,3 +203,6 @@ export function mount({ element, signal, session }) {
     },
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

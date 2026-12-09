@@ -1,3 +1,4 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { experiment, plot, legend } from "../common/ui.js";
 import { adc, compare, FULL_WELL, ADC_SPAN } from "./model.js";
 
@@ -14,7 +15,7 @@ function stairs(bits, gain, maximum) {
   return result;
 }
 
-export function mount({ element, signal, session }) {
+function mount({ element, signal, session }) {
   return experiment({
     element,
     signal,
@@ -166,3 +167,6 @@ export function mount({ element, signal, session }) {
     },
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

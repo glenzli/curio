@@ -1,9 +1,10 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { migrateStageProgress, experiment } from "../common/ui.js";
 import { replay } from "../common/replay.js";
 import { packingDemo, payloadRate } from "./model.js";
 const hex = (x, d = 3) => `0x${x.toString(16).padStart(d, "0")}`,
   bin = (x) => x.toString(2).padStart(8, "0");
-export function mount({ element, signal, session }) {
+function mount({ element, signal, session }) {
   return experiment({
     version: 2,
     migrate: (saved) => migrateStageProgress(saved, 25, 3),
@@ -181,3 +182,6 @@ export function mount({ element, signal, session }) {
       }),
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

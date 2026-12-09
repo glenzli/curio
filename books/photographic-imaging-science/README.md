@@ -1,5 +1,7 @@
 # 摄影成像科学
 
+[English edition](locales/en/00_preface_scope_and_measurement.md) · [双语维护说明](BILINGUAL.md)
+
 <p align="center">
   <img src="assets/cover.png" alt="镜头剖面、光束与 CMOS 像素阵列" width="560">
 </p>
@@ -8,7 +10,7 @@
 
 许可：[CC BY-NC-ND 4.0](../../LICENSE)。
 
-当前封面包含横排书名与作者名，网站可直接使用完整图片。文件、来源和排字说明见[封面资料](assets/cover-notes.md)。网站发布可用 Markdown Book 0.9.0 的构建参数指定封面与“返回书架”入口；书稿清单继续兼容 0.8.0。
+当前封面包含横排书名与作者名，网站可直接使用完整图片。文件、来源和排字说明见[封面资料](assets/cover-notes.md)。本书的双语阅读需要 Markdown Book 0.10.0 或更新版本。两版共用实验模型，正文页顶部可切换语言。网站发布可用构建参数指定封面与返回书架入口。
 
 状态：修订稿。全书含序章及 18 章正文、55 幅可复现技术图、89 道练习及逐题答案。
 本轮修订重写叙述、补充技术推导，并核对关键公式与一手资料；尚无真实器材数据集的

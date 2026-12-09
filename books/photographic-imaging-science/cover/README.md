@@ -64,3 +64,11 @@ V4 的可选纵排使用 `direction: "vertical"`、`x`、`baseline` 与 `lineGap
 脚本只生成预览，不自动覆盖书稿中的正式封面。确认新版后，再将对应的完整
 `cover.png` 复制到 `assets/cover.png`，同时更新 `published-build.json`。
 网站使用这张完整图片，无需额外叠加书名或作者。
+
+## 英文版
+
+英文版沿用横排插画和 Smiley Sans Oblique。书名排两行，作者名放在书名下方。成品和构建记录在 locales/en，字体文件由同一份外部字体目录提供。
+
+~~~bash
+node build-cover.mjs --font-dir ../../../../storybook-co-editor/app/src/assets/fonts/display --art artwork-vertical-v3.png --layout cover-layout-en.json --language en --out out/english
+~~~

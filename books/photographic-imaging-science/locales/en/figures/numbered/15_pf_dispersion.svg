@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" role="img" aria-label="Figure 15.2. Opposite dispersion of refractive and PF elements" xml:lang="en">
+<defs>
+<marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L8,3 z" fill="context-stroke" /></marker>
+<marker id="arrow-open" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,3 L0,6" fill="none" stroke="context-stroke" /></marker>
+</defs>
+<rect width="1000" height="600" fill="#fafbfc" />
+<rect x="8" y="8" width="984" height="584" rx="12" fill="#fff" stroke="#e6e9ed" />
+<text x="36.00" y="39.00" fill="#25303b" font-size="25" font-weight="600" text-anchor="start" font-family="Arial, PingFang SC, Hiragino Sans GB, sans-serif">Figure 15.2. Opposite dispersion of refractive and PF elements</text>
+<line x1="36.00" y1="60.00" x2="964.00" y2="60.00" stroke="#edf0f4" stroke-width="1" opacity="1.0" />
+<rect x="45.00" y="85.00" width="285.00" height="410.00" rx="9" fill="#fbfcfd" stroke="#d5dce4" stroke-width="1" opacity="1.0" />
+<text x="187.50" y="114.00" fill="#25303b" font-size="18" font-weight="600" text-anchor="middle" font-family="Arial, PingFang SC, Hiragino Sans GB, sans-serif">Positive refractive lens</text>
+<rect x="357.00" y="85.00" width="285.00" height="410.00" rx="9" fill="#fbfcfd" stroke="#d5dce4" stroke-width="1" opacity="1.0" />
+<text x="499.50" y="114.00" fill="#25303b" font-size="18" font-weight="600" text-anchor="middle" font-family="Arial, PingFang SC, Hiragino Sans GB, sans-serif">Positive PF element</text>
+<rect x="670.00" y="85.00" width="285.00" height="410.00" rx="9" fill="#fbfcfd" stroke="#d5dce4" stroke-width="1" opacity="1.0" />
+<text x="812.50" y="114.00" fill="#25303b" font-size="18" font-weight="600" text-anchor="middle" font-family="Arial, PingFang SC, Hiragino Sans GB, sans-serif">Combined correction</text>
+<line x1="70.00" y1="300.00" x2="305.00" y2="300.00" stroke="#7a8590" stroke-width="1" opacity="1.0" stroke-dasharray="6 5" />
+<line x1="145.00" y1="175.00" x2="145.00" y2="425.00" stroke="#25303b" stroke-width="5" opacity="1.0" />
+<line x1="70.00" y1="230.00" x2="145.00" y2="230.00" stroke="#316fa4" stroke-width="2.5" opacity="1.0" />
+<line x1="145.00" y1="230.00" x2="220.00" y2="300.00" stroke="#316fa4" stroke-width="2.5" opacity="1.0" />
+<line x1="70.00" y1="370.00" x2="145.00" y2="370.00" stroke="#bd5b54" stroke-width="2.5" opacity="1.0" />
+<line x1="145.00" y1="370.00" x2="280.00" y2="300.00" stroke="#bd5b54" stroke-width="2.5" opacity="1.0" />
+<circle cx="220.00" cy="300.00" r="5.00" fill="#316fa4" stroke="#316fa4" stroke-width="2" opacity="1.0" />
+<circle cx="280.00" cy="300.00" r="5.00" fill="#bd5b54" stroke="#bd5b54" stroke-width="2" opacity="1.0" />
+<line x1="382.00" y1="300.00" x2="617.00" y2="300.00" stroke="#7a8590" stroke-width="1" opacity="1.0" stroke-dasharray="6 5" />
+<line x1="457.00" y1="175.00" x2="457.00" y2="425.00" stroke="#25303b" stroke-width="5" opacity="1.0" />
+<line x1="382.00" y1="230.00" x2="457.00" y2="230.00" stroke="#316fa4" stroke-width="2.5" opacity="1.0" />
+<line x1="457.00" y1="230.00" x2="592.00" y2="300.00" stroke="#316fa4" stroke-width="2.5" opacity="1.0" />
+<line x1="382.00" y1="370.00" x2="457.00" y2="370.00" stroke="#bd5b54" stroke-width="2.5" opacity="1.0" />
+<line x1="457.00" y1="370.00" x2="532.00" y2="300.00" stroke="#bd5b54" stroke-width="2.5" opacity="1.0" />
+<circle cx="592.00" cy="300.00" r="5.00" fill="#316fa4" stroke="#316fa4" stroke-width="2" opacity="1.0" />
+<circle cx="532.00" cy="300.00" r="5.00" fill="#bd5b54" stroke="#bd5b54" stroke-width="2" opacity="1.0" />
+<line x1="695.00" y1="300.00" x2="930.00" y2="300.00" stroke="#7a8590" stroke-width="1" opacity="1.0" stroke-dasharray="6 5" />
+<line x1="770.00" y1="175.00" x2="770.00" y2="425.00" stroke="#25303b" stroke-width="5" opacity="1.0" />
+<line x1="805.00" y1="190.00" x2="805.00" y2="410.00" stroke="#8971ac" stroke-width="5" opacity="1.0" />
+<line x1="695.00" y1="230.00" x2="770.00" y2="230.00" stroke="#316fa4" stroke-width="2.5" opacity="1.0" />
+<line x1="770.00" y1="230.00" x2="805.00" y2="243.61" stroke="#316fa4" stroke-width="2.5" opacity="1.0" />
+<line x1="805.00" y1="243.61" x2="895.00" y2="300.00" stroke="#316fa4" stroke-width="2.5" opacity="1.0" />
+<line x1="695.00" y1="370.00" x2="770.00" y2="370.00" stroke="#bd5b54" stroke-width="2.5" opacity="1.0" />
+<line x1="770.00" y1="370.00" x2="805.00" y2="359.11" stroke="#bd5b54" stroke-width="2.5" opacity="1.0" />
+<line x1="805.00" y1="359.11" x2="895.00" y2="300.00" stroke="#bd5b54" stroke-width="2.5" opacity="1.0" />
+<circle cx="895.00" cy="300.00" r="5.00" fill="#316fa4" stroke="#316fa4" stroke-width="2" opacity="1.0" />
+<circle cx="895.00" cy="300.00" r="5.00" fill="#bd5b54" stroke="#bd5b54" stroke-width="2" opacity="1.0" />
+<text x="500.00" y="555.00" fill="#25303b" font-size="19" font-weight="400" text-anchor="middle" font-family="Arial, PingFang SC, Hiragino Sans GB, sans-serif">PF: f(λ) ∝ 1/λ. Pairing opposite dispersion can ease chromatic correction in long lenses.</text>
+</svg>

@@ -1,3 +1,4 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { experiment, plot } from "../common/ui.js";
 import {
   WIDTH,
@@ -78,7 +79,7 @@ function weightStrip(canvas, result) {
   context.putImageData(image, 0, 0);
 }
 
-export function mount({ element, signal, session }) {
+function mount({ element, signal, session }) {
   let cachedKey, frames, estimatedKey, registration;
   return experiment({
     element,
@@ -427,3 +428,6 @@ export function mount({ element, signal, session }) {
     },
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

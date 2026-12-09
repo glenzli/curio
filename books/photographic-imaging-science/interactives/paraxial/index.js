@@ -1,3 +1,4 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { thinGroup } from "../common/optics-drawing.js";
 import { experiment } from "../common/ui.js";
 import { lensSystem } from "./model.js";
@@ -47,7 +48,7 @@ function diagram(p, m) {
   return { markup: `<svg role="img" aria-label="两薄镜组的近轴光线、主平面、像面和实虚交点" viewBox="0 0 520 ${ruler ? 430 : 355}">${drawing}</svg>`, offscreen: imageX !== null && (imageX < min || imageX > max) };
 }
 
-export function mount({ element, signal, session }) {
+function mount({ element, signal, session }) {
   return experiment({
     element, signal, session, kicker: "近轴镜组 · ABCD 与逐面追迹", title: "焦距从主平面量起，后焦距从后组量起",
     intro: "正、负两薄组按不同次序组成望远型或反望远型模型。组间距决定系统光焦度、主平面和焦点位置；像面位置可独立调节。",
@@ -73,7 +74,7 @@ export function mount({ element, signal, session }) {
       const m = lensSystem(p), d = diagram(p, m);
       const [A, B, C, D] = m.matrix;
       root.querySelector("[data-mode]").textContent = state.finite ? `有限物点：z = −${state.objectDistance} mm，y = 0.25 mm。` : "轴上平行入射；有限物距滑块暂不参与计算。";
-      root.querySelector('input[aria-label="有限物距 · 从前组量起"]').disabled = !state.finite;
+      root.querySelector('input[data-control-key="objectDistance"]').disabled = !state.finite;
       root.querySelector("[data-stats]").innerHTML = [
         ["有效焦距 f", mm(m.focalLength), m.afocal ? "无焦系统，C = 0" : "从像方主平面 H′ 量起"],
         ["后焦距 BFD", mm(m.bfd), "轴上平行光 · 从后组量起"],
@@ -92,3 +93,6 @@ export function mount({ element, signal, session }) {
     },
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

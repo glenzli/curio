@@ -1,6 +1,7 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { samplingModel } from "./model.js";
 import { experiment, plot, points, legend } from "../common/ui.js";
-export function mount({ element, signal, session }) {
+function mount({ element, signal, session }) {
   return experiment({
     element,
     signal,
@@ -102,3 +103,6 @@ export function mount({ element, signal, session }) {
     },
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

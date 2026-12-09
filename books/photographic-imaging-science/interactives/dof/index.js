@@ -1,3 +1,4 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { experiment } from "../common/ui.js";
 import { depthOfField, tracedBlur, numericalLimits } from "./model.js";
 const distance = (w) => (w === 0 ? "∞" : `${(1 / w).toFixed(3)} m`),
@@ -62,7 +63,7 @@ function graph(m) {
     body += `<circle cx="${x(p.subjectVergence)}" cy="${y((m.diameter * 1000) / p.criterionUm)}" r="4" fill="#b47b43"/>`;
   return `<svg role="img" aria-label="景深近远界与连续变化的弥散圈" viewBox="0 0 570 267">${body}<text x="285" y="261" text-anchor="middle">物距 · 按倒数距离均匀排布</text></svg>`;
 }
-export function mount({ element, signal, session }) {
+function mount({ element, signal, session }) {
   return experiment({
     element,
     signal,
@@ -182,3 +183,6 @@ export function mount({ element, signal, session }) {
     },
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

@@ -1,3 +1,4 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { migrateStageProgress, experiment } from "../common/ui.js";
 import { replay } from "../common/replay.js";
 import {
@@ -7,7 +8,7 @@ import {
   dualMoments,
 } from "./model.js";
 import { readoutCards, scatterFigure } from "./figures.js";
-export function mount({ element, signal, session }) {
+function mount({ element, signal, session }) {
   let cacheKey, cache;
   return experiment({
     version: 2,
@@ -191,10 +192,10 @@ export function mount({ element, signal, session }) {
       root.querySelector("[data-truth]").textContent =
         `独立真值对照：按各噪声源的路径传播得到协方差 ${m.cov[0][1].toFixed(9)}、融合方差 ${m.variance.toFixed(9)} (e⁻)²；条件协方差与标量二次最小化给出 ${t.covariance.toFixed(9)}、${t.variance.toFixed(9)}。统计只读取H、L和融合结果，不用生成电荷修正观测。`;
       for (const b of root.querySelectorAll(".actions button"))
-        if (["同一次曝光", "两次独立曝光"].includes(b.textContent))
+        if (["同一次曝光", "两次独立曝光"].includes(b.dataset.preset))
           b.setAttribute(
             "aria-pressed",
-            String((b.textContent === "同一次曝光") === (p.mode === "shared")),
+            String((b.dataset.preset === "同一次曝光") === (p.mode === "shared")),
           );
     },
     setup: ({ root, state, render }) =>
@@ -211,3 +212,6 @@ export function mount({ element, signal, session }) {
       }),
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

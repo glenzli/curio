@@ -1,8 +1,9 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { migrateStageProgress, experiment } from "../common/ui.js";
 import { replay } from "../common/replay.js";
 import { observations, experimentData, correlation } from "./model.js";
 import { scatterFigure, covarianceTable, NAMES } from "./figures.js";
-export function mount({ element, signal, session }) {
+function mount({ element, signal, session }) {
   let rawKey, key, raw, m;
   return experiment({
     version: 2,
@@ -172,3 +173,6 @@ export function mount({ element, signal, session }) {
       }),
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);

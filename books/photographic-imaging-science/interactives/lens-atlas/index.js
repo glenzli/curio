@@ -1,9 +1,10 @@
+import { withEnglishView } from "../common/localized-entry.js";
 import { experiment } from "../common/ui.js";
 import { replay } from "../common/replay.js";
 import { lessonBody } from "../common/lesson-view.js";
 import { GROUP_COLORS } from "./drawing.js";
 import { spec, evaluate } from "./lesson.js";
-export function mount(context) {
+function mount(context) {
   let root, state, render, lastType;
   return experiment({
     ...context,
@@ -56,3 +57,6 @@ export function mount(context) {
     },
   });
 }
+
+export { mountLocalized as mount };
+const mountLocalized = withEnglishView(mount);
