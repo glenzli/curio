@@ -1,6 +1,6 @@
 # 范畴论：从普通范畴到 $\infty$-范畴
 
-作者：Dr. Stochastic Parrot
+作者：Glen Li 与 GPT 6.2 Sol
 
 本书从集合、偏序与预层出发，讲解 Yoneda 引理、极限、伴随和 Kan 延拓，再用拟范畴（quasi-category）重建这些语言中的高阶构造。掌握两条主线后，可以按问题进入稳定同伦、几何、代数或逻辑专题。
 

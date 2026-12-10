@@ -3,7 +3,7 @@
   "id": "category-theory",
   "title": "范畴论：从普通范畴到 ∞-范畴",
   "description": "中文范畴论教材，从普通范畴的泛性质讲到 ∞-范畴，附稳定同伦、几何、代数与逻辑专题和习题解答。",
-  "author": "Dr. Stochastic Parrot",
+  "author": "Glen Li and GPT 6.2 Sol",
   "language": "zh-CN",
   "license": {
     "name": "CC BY-NC-ND 4.0",
