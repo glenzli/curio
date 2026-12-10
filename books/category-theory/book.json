@@ -1,0 +1,307 @@
+{
+  "formatVersion": 1,
+  "id": "category-theory",
+  "title": "范畴论：从普通范畴到 ∞-范畴",
+  "description": "中文范畴论教材，从普通范畴的泛性质讲到 ∞-范畴，附稳定同伦、几何、代数与逻辑专题和习题解答。",
+  "author": "Dr. Stochastic Parrot",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "readme",
+      "file": "README.md",
+      "title": "范畴论：从普通范畴到 ∞-范畴"
+    },
+    {
+      "id": "00-preface-and-scope",
+      "file": "00_preface_and_scope.md"
+    },
+    {
+      "id": "01-categories-functors-natural-transformations",
+      "file": "01_categories_functors_natural_transformations.md"
+    },
+    {
+      "id": "02-universal-properties-and-yoneda",
+      "file": "02_universal_properties_and_yoneda.md"
+    },
+    {
+      "id": "03-limits-and-colimits",
+      "file": "03_limits_and_colimits.md"
+    },
+    {
+      "id": "04-adjoint-functors",
+      "file": "04_adjoint_functors.md"
+    },
+    {
+      "id": "05-representables-density-generators",
+      "file": "05_representables_density_generators.md"
+    },
+    {
+      "id": "06-kan-extensions",
+      "file": "06_kan_extensions.md"
+    },
+    {
+      "id": "07-monads-and-algebras",
+      "file": "07_monads_and_algebras.md"
+    },
+    {
+      "id": "08-monoidal-categories",
+      "file": "08_monoidal_categories.md"
+    },
+    {
+      "id": "11-ends-and-coends",
+      "file": "11_ends_and_coends.md"
+    },
+    {
+      "id": "09-closed-categories-and-day-convolution",
+      "file": "09_closed_categories_and_day_convolution.md"
+    },
+    {
+      "id": "10-enriched-categories",
+      "file": "10_enriched_categories.md"
+    },
+    {
+      "id": "12-presentable-and-accessible-categories",
+      "file": "12_presentable_and_accessible_categories.md"
+    },
+    {
+      "id": "13-exact-abelian-grothendieck-categories",
+      "file": "13_exact_abelian_grothendieck_categories.md"
+    },
+    {
+      "id": "14-sites-sheaves-and-topoi",
+      "file": "14_sites_sheaves_and_topoi.md"
+    },
+    {
+      "id": "17-simplicial-sets-and-quasicategories",
+      "file": "17_simplicial_sets_and_quasicategories.md"
+    },
+    {
+      "id": "18-limits-adjunctions-in-infinity-categories",
+      "file": "18_limits_adjunctions_in_infinity_categories.md",
+      "title": "第十八章：∞-范畴中的等价、极限和伴随"
+    },
+    {
+      "id": "19-cartesian-fibrations-and-straightening",
+      "file": "19_cartesian_fibrations_and_straightening.md"
+    },
+    {
+      "id": "15-two-categories-and-bicategories",
+      "file": "15_two_categories_and_bicategories.md"
+    },
+    {
+      "id": "54-orthogonality-factorization-systems-and-weak-factorization",
+      "file": "54_orthogonality_factorization_systems_and_weak_factorization.md"
+    },
+    {
+      "id": "16-model-categories-and-homotopy-categories",
+      "file": "16_model_categories_and_homotopy_categories.md"
+    },
+    {
+      "id": "29-relative-categories-simplicial-localization-and-model-comparisons",
+      "file": "29_relative_categories_simplicial_localization_and_model_comparisons.md"
+    },
+    {
+      "id": "53-infinity-cosmoi-model-independent-infinity-category-theory",
+      "file": "53_infinity_cosmoi_model_independent_infinity_category_theory.md",
+      "title": "第五十三章：∞-Cosmos 与模型无关的高阶范畴论"
+    },
+    {
+      "id": "23-presentable-infinity-categories-and-localizations",
+      "file": "23_presentable_infinity_categories_and_localizations.md",
+      "title": "第二十三章：可表现 ∞-范畴、可达局部化与 Prᴸ"
+    },
+    {
+      "id": "20-stable-infinity-categories-and-spectra",
+      "file": "20_stable_infinity_categories_and_spectra.md",
+      "title": "第二十章：稳定 ∞-范畴与谱"
+    },
+    {
+      "id": "21-higher-topos-theory",
+      "file": "21_higher_topos_theory.md"
+    },
+    {
+      "id": "22-higher-algebra-and-infinity-operads",
+      "file": "22_higher_algebra_and_infinity_operads.md",
+      "title": "第二十二章：高阶代数、∞-operad 与幺半 ∞-范畴"
+    },
+    {
+      "id": "26-compact-generation-brown-representability-and-bousfield-localization",
+      "file": "26_compact_generation_brown_representability_and_bousfield_localization.md"
+    },
+    {
+      "id": "49-derivators-homotopy-kan-extensions-and-stable-derivators",
+      "file": "49_derivators_homotopy_kan_extensions_and_stable_derivators.md"
+    },
+    {
+      "id": "56-idempotents-karoubi-envelopes-and-absolute-colimits",
+      "file": "56_idempotents_karoubi_envelopes_and_absolute_colimits.md"
+    },
+    {
+      "id": "24-profunctors-cauchy-completion-and-correspondences",
+      "file": "24_profunctors_cauchy_completion_and_correspondences.md"
+    },
+    {
+      "id": "25-enriched-profunctors-equipments-and-base-change",
+      "file": "25_enriched_profunctors_equipments_and_base_change.md"
+    },
+    {
+      "id": "28-six-functor-formalism-base-change-and-projection-formula",
+      "file": "28_six_functor_formalism_base_change_and_projection_formula.md"
+    },
+    {
+      "id": "35-barr-beck-lurie-monadicity-and-descent",
+      "file": "35_barr_beck_lurie_monadicity_and_descent.md"
+    },
+    {
+      "id": "50-stacks-gerbes-and-nonabelian-cohomology",
+      "file": "50_stacks_gerbes_and_nonabelian_cohomology.md"
+    },
+    {
+      "id": "51-categorical-galois-theory-descent-and-effective-descent",
+      "file": "51_categorical_galois_theory_descent_and_effective_descent.md"
+    },
+    {
+      "id": "27-dg-categories-enhancements-and-derived-morita-theory",
+      "file": "27_dg_categories_enhancements_and_derived_morita_theory.md"
+    },
+    {
+      "id": "30-dg-quotients-localizing-invariants-and-noncommutative-motives",
+      "file": "30_dg_quotients_localizing_invariants_and_noncommutative_motives.md"
+    },
+    {
+      "id": "32-chromatic-homotopy-bousfield-lattices-and-telescope-conjecture",
+      "file": "32_chromatic_homotopy_bousfield_lattices_and_telescope_conjecture.md"
+    },
+    {
+      "id": "37-tensor-triangular-geometry-balmer-spectra-and-support",
+      "file": "37_tensor_triangular_geometry_balmer_spectra_and_support.md"
+    },
+    {
+      "id": "38-topological-hochschild-homology-cyclotomic-trace-and-tc",
+      "file": "38_topological_hochschild_homology_cyclotomic_trace_and_tc.md"
+    },
+    {
+      "id": "39-goodwillie-calculus-excisive-functors-and-derivatives",
+      "file": "39_goodwillie_calculus_excisive_functors_and_derivatives.md"
+    },
+    {
+      "id": "42-factorization-homology-en-algebras-and-nonabelian-poincare-duality",
+      "file": "42_factorization_homology_en_algebras_and_nonabelian_poincare_duality.md",
+      "title": "第四十二章：因子化同调、Eₙ-代数与非阿贝尔 Poincare 对偶"
+    },
+    {
+      "id": "48-higher-morita-traces-and-en-koszul-duality",
+      "file": "48_higher_morita_traces_and_en_koszul_duality.md",
+      "title": "第四十八章：高阶 Morita、Trace 与 Eₙ-Koszul 对偶"
+    },
+    {
+      "id": "31-perverse-sheaves-recollement-and-t-structures",
+      "file": "31_perverse_sheaves_recollement_and_t_structures.md"
+    },
+    {
+      "id": "33-d-modules-riemann-hilbert-and-de-rham-functors",
+      "file": "33_d_modules_riemann_hilbert_and_de_rham_functors.md"
+    },
+    {
+      "id": "47-stratified-homotopy-exit-path-categories-and-constructible-sheaves",
+      "file": "47_stratified_homotopy_exit_path_categories_and_constructible_sheaves.md"
+    },
+    {
+      "id": "34-derived-algebraic-geometry-cotangent-complexes-and-spectral-stacks",
+      "file": "34_derived_algebraic_geometry_cotangent_complexes_and_spectral_stacks.md"
+    },
+    {
+      "id": "36-tannaka-duality-affine-group-schemes-and-higher-reconstruction",
+      "file": "36_tannaka_duality_affine_group_schemes_and_higher_reconstruction.md"
+    },
+    {
+      "id": "40-motivic-homotopy-a1-localization-and-six-operations",
+      "file": "40_motivic_homotopy_a1_localization_and_six_operations.md",
+      "title": "第四十章：Motivic homotopy、𝔸¹-局部化与六操作"
+    },
+    {
+      "id": "43-condensed-sets-solid-modules-and-analytic-categories",
+      "file": "43_condensed_sets_solid_modules_and_analytic_categories.md"
+    },
+    {
+      "id": "41-categorical-logic-dependent-type-theory-and-univalence",
+      "file": "41_categorical_logic_dependent_type_theory_and_univalence.md"
+    },
+    {
+      "id": "45-exact-completions-relations-allegories-and-regular-logic",
+      "file": "45_exact_completions_relations_allegories_and_regular_logic.md"
+    },
+    {
+      "id": "44-syntactic-categories-classifying-toposes-and-tripos",
+      "file": "44_syntactic_categories_classifying_toposes_and_tripos.md"
+    },
+    {
+      "id": "55-sketches-doctrines-and-categorical-theories",
+      "file": "55_sketches_doctrines_and_categorical_theories.md"
+    },
+    {
+      "id": "52-polynomial-functors-species-analytic-functors-and-w-types",
+      "file": "52_polynomial_functors_species_analytic_functors_and_w_types.md"
+    },
+    {
+      "id": "46-cohesive-toposes-modalities-and-differential-cohesion",
+      "file": "46_cohesive_toposes_modalities_and_differential_cohesion.md"
+    },
+    {
+      "id": "a-universes-and-size",
+      "file": "A_universes_and_size.md"
+    },
+    {
+      "id": "b-simplex-category-and-nerve-details",
+      "file": "B_simplex_category_and_nerve_details.md"
+    },
+    {
+      "id": "c-universal-property-templates",
+      "file": "C_universal_property_templates.md"
+    },
+    {
+      "id": "d-theorem-source-index",
+      "file": "D_theorem_source_index.md"
+    },
+    {
+      "id": "e-higher-categorical-technical-models",
+      "file": "E_higher_categorical_technical_models.md"
+    },
+    {
+      "id": "comprehensive-exercises",
+      "file": "COMPREHENSIVE_EXERCISES.md"
+    },
+    {
+      "id": "comprehensive-solutions",
+      "file": "COMPREHENSIVE_SOLUTIONS.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    },
+    {
+      "id": "notation",
+      "file": "NOTATION.md"
+    },
+    {
+      "id": "term-index",
+      "file": "TERM_INDEX.md"
+    },
+    {
+      "id": "sources",
+      "file": "SOURCES.md"
+    },
+    {
+      "id": "chapter-source-notes",
+      "file": "CHAPTER_SOURCE_NOTES.md"
+    },
+    {
+      "id": "theorem-dependencies",
+      "file": "THEOREM_DEPENDENCIES.md"
+    }
+  ]
+}
