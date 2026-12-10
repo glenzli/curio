@@ -9,6 +9,8 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+from validate_bilingual import main as check_bilingual
+
 
 ROOT = Path(__file__).resolve().parent
 CHAPTER_FILE = re.compile(r"^(?:[0-9][0-9]|[ABCE])_.*\.md$")
@@ -266,6 +268,7 @@ def main() -> int:
             print(f"- {failure}")
         return 1
 
+    check_bilingual()
     print("validation=ok")
     return 0
 

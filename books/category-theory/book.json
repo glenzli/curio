@@ -303,5 +303,298 @@
       "id": "theorem-dependencies",
       "file": "THEOREM_DEPENDENCIES.md"
     }
-  ]
+  ],
+  "locales": {
+    "en": {
+      "label": "English",
+      "title": "Category Theory: From Ordinary Categories to ∞-Categories",
+      "description": "A category theory textbook from ordinary universal properties to ∞-categories, with topics in stable homotopy, geometry, algebra, and logic, and problems with solutions.",
+      "chapters": {
+        "readme": {
+          "file": "locales/en/README.md",
+          "title": "Category Theory: From Ordinary Categories to ∞-Categories"
+        },
+        "00-preface-and-scope": {
+          "file": "locales/en/00_preface_and_scope.md",
+          "title": "Prologue — Scope, Sources, and Standards of Rigor"
+        },
+        "01-categories-functors-natural-transformations": {
+          "file": "locales/en/01_categories_functors_natural_transformations.md",
+          "title": "Chapter 1 — Categories, Functors, and Natural Transformations"
+        },
+        "02-universal-properties-and-yoneda": {
+          "file": "locales/en/02_universal_properties_and_yoneda.md",
+          "title": "Chapter 2 — Universal Properties and the Yoneda Lemma"
+        },
+        "03-limits-and-colimits": {
+          "file": "locales/en/03_limits_and_colimits.md",
+          "title": "Chapter 3 — Limits and Colimits"
+        },
+        "04-adjoint-functors": {
+          "file": "locales/en/04_adjoint_functors.md",
+          "title": "Chapter 4 — Adjoints"
+        },
+        "05-representables-density-generators": {
+          "file": "locales/en/05_representables_density_generators.md",
+          "title": "Chapter 5 — Representable Functors, Density, and Generators"
+        },
+        "06-kan-extensions": {
+          "file": "locales/en/06_kan_extensions.md",
+          "title": "Chapter 6 — Kan Extensions"
+        },
+        "07-monads-and-algebras": {
+          "file": "locales/en/07_monads_and_algebras.md",
+          "title": "Chapter 7 — Monads, Comonads, and Algebras"
+        },
+        "08-monoidal-categories": {
+          "file": "locales/en/08_monoidal_categories.md",
+          "title": "Chapter 8 — Monoidal Categories and Coherence"
+        },
+        "11-ends-and-coends": {
+          "file": "locales/en/11_ends_and_coends.md",
+          "title": "Chapter 11 — Ends, Coends, and the Fubini Theorem"
+        },
+        "09-closed-categories-and-day-convolution": {
+          "file": "locales/en/09_closed_categories_and_day_convolution.md",
+          "title": "Chapter 9 — Closed Categories, Tensor–Hom Adjunctions, and Day Convolution"
+        },
+        "10-enriched-categories": {
+          "file": "locales/en/10_enriched_categories.md",
+          "title": "Chapter 10 — Enriched Categories, Weighted Limits, and the Enriched Yoneda Lemma"
+        },
+        "12-presentable-and-accessible-categories": {
+          "file": "locales/en/12_presentable_and_accessible_categories.md",
+          "title": "Chapter 12 — Locally Presentable and Accessible Categories"
+        },
+        "13-exact-abelian-grothendieck-categories": {
+          "file": "locales/en/13_exact_abelian_grothendieck_categories.md",
+          "title": "Chapter 13 — Regular, Barr-Exact, Abelian, and Grothendieck Categories"
+        },
+        "14-sites-sheaves-and-topoi": {
+          "file": "locales/en/14_sites_sheaves_and_topoi.md",
+          "title": "Chapter 14 — Sites, Sheaves, and Grothendieck Topoi"
+        },
+        "17-simplicial-sets-and-quasicategories": {
+          "file": "locales/en/17_simplicial_sets_and_quasicategories.md",
+          "title": "Chapter 17 — Simplicial Sets and Quasi-Categories"
+        },
+        "18-limits-adjunctions-in-infinity-categories": {
+          "file": "locales/en/18_limits_adjunctions_in_infinity_categories.md",
+          "title": "Chapter 18 — Equivalences, Limits, and Adjunctions in ∞-Categories"
+        },
+        "19-cartesian-fibrations-and-straightening": {
+          "file": "locales/en/19_cartesian_fibrations_and_straightening.md",
+          "title": "Chapter 19 — Cartesian Fibrations and Straightening"
+        },
+        "15-two-categories-and-bicategories": {
+          "file": "locales/en/15_two_categories_and_bicategories.md",
+          "title": "Chapter 15 — 2-Categories, Bicategories, and Weak Coherence"
+        },
+        "54-orthogonality-factorization-systems-and-weak-factorization": {
+          "file": "locales/en/54_orthogonality_factorization_systems_and_weak_factorization.md",
+          "title": "Chapter 54 — Orthogonality, Factorization Systems, and Weak Factorization Systems"
+        },
+        "16-model-categories-and-homotopy-categories": {
+          "file": "locales/en/16_model_categories_and_homotopy_categories.md",
+          "title": "Chapter 16 — Model Categories and Homotopy Categories"
+        },
+        "29-relative-categories-simplicial-localization-and-model-comparisons": {
+          "file": "locales/en/29_relative_categories_simplicial_localization_and_model_comparisons.md",
+          "title": "Chapter 29 — Relative Categories, Simplicial Localization, and Model Comparisons"
+        },
+        "53-infinity-cosmoi-model-independent-infinity-category-theory": {
+          "file": "locales/en/53_infinity_cosmoi_model_independent_infinity_category_theory.md",
+          "title": "Chapter 53 — ∞-Cosmoi and Model-Independent Higher Category Theory"
+        },
+        "23-presentable-infinity-categories-and-localizations": {
+          "file": "locales/en/23_presentable_infinity_categories_and_localizations.md",
+          "title": "Chapter 23 — Presentable ∞-Categories, Accessible Localizations, and Prᴸ"
+        },
+        "20-stable-infinity-categories-and-spectra": {
+          "file": "locales/en/20_stable_infinity_categories_and_spectra.md",
+          "title": "Chapter 20 — Stable ∞-Categories and Spectra"
+        },
+        "21-higher-topos-theory": {
+          "file": "locales/en/21_higher_topos_theory.md",
+          "title": "Chapter 21 — Higher Topos Theory"
+        },
+        "22-higher-algebra-and-infinity-operads": {
+          "file": "locales/en/22_higher_algebra_and_infinity_operads.md",
+          "title": "Chapter 22 — Higher Algebra, ∞-Operads, and Monoidal ∞-Categories"
+        },
+        "26-compact-generation-brown-representability-and-bousfield-localization": {
+          "file": "locales/en/26_compact_generation_brown_representability_and_bousfield_localization.md",
+          "title": "Chapter 26 — Compact Generation, Brown Representability, and Bousfield Localization"
+        },
+        "49-derivators-homotopy-kan-extensions-and-stable-derivators": {
+          "file": "locales/en/49_derivators_homotopy_kan_extensions_and_stable_derivators.md",
+          "title": "Chapter 49 — Derivators, Homotopy Kan Extensions, and Stable Derivators"
+        },
+        "56-idempotents-karoubi-envelopes-and-absolute-colimits": {
+          "file": "locales/en/56_idempotents_karoubi_envelopes_and_absolute_colimits.md",
+          "title": "Chapter 56 — Splitting Idempotents, the Karoubi Envelope, and Absolute Colimits"
+        },
+        "24-profunctors-cauchy-completion-and-correspondences": {
+          "file": "locales/en/24_profunctors_cauchy_completion_and_correspondences.md",
+          "title": "Chapter 24 — Profunctors, Cauchy Completion, and Correspondences"
+        },
+        "25-enriched-profunctors-equipments-and-base-change": {
+          "file": "locales/en/25_enriched_profunctors_equipments_and_base_change.md",
+          "title": "Chapter 25 — Enriched Profunctors, Equipments, and the Beck–Chevalley Condition"
+        },
+        "28-six-functor-formalism-base-change-and-projection-formula": {
+          "file": "locales/en/28_six_functor_formalism_base_change_and_projection_formula.md",
+          "title": "Chapter 28 — The Six-Functor Formalism, Base Change, and the Projection Formula"
+        },
+        "35-barr-beck-lurie-monadicity-and-descent": {
+          "file": "locales/en/35_barr_beck_lurie_monadicity_and_descent.md",
+          "title": "Chapter 35 — Barr–Beck–Lurie Monadicity, Comonadicity, and Descent"
+        },
+        "50-stacks-gerbes-and-nonabelian-cohomology": {
+          "file": "locales/en/50_stacks_gerbes_and_nonabelian_cohomology.md",
+          "title": "Chapter 50 — Stacks, Gerbes, and Nonabelian Cohomology"
+        },
+        "51-categorical-galois-theory-descent-and-effective-descent": {
+          "file": "locales/en/51_categorical_galois_theory_descent_and_effective_descent.md",
+          "title": "Chapter 51 — Categorical Galois Theory, Descent, and Effective Descent"
+        },
+        "27-dg-categories-enhancements-and-derived-morita-theory": {
+          "file": "locales/en/27_dg_categories_enhancements_and_derived_morita_theory.md",
+          "title": "Chapter 27 — dg Categories, Stable Enhancements, and Derived Morita Theory"
+        },
+        "30-dg-quotients-localizing-invariants-and-noncommutative-motives": {
+          "file": "locales/en/30_dg_quotients_localizing_invariants_and_noncommutative_motives.md",
+          "title": "Chapter 30 — DG Quotients, Localizing Invariants, and Noncommutative Motives"
+        },
+        "32-chromatic-homotopy-bousfield-lattices-and-telescope-conjecture": {
+          "file": "locales/en/32_chromatic_homotopy_bousfield_lattices_and_telescope_conjecture.md",
+          "title": "Chapter 32 — Chromatic Homotopy, the Bousfield Lattice, and the Telescope Conjecture"
+        },
+        "37-tensor-triangular-geometry-balmer-spectra-and-support": {
+          "file": "locales/en/37_tensor_triangular_geometry_balmer_spectra_and_support.md",
+          "title": "Chapter 37 — Tensor Triangular Geometry, the Balmer Spectrum, and Support"
+        },
+        "38-topological-hochschild-homology-cyclotomic-trace-and-tc": {
+          "file": "locales/en/38_topological_hochschild_homology_cyclotomic_trace_and_tc.md",
+          "title": "Chapter 38 — Topological Hochschild Homology, the Cyclotomic Trace, and TC"
+        },
+        "39-goodwillie-calculus-excisive-functors-and-derivatives": {
+          "file": "locales/en/39_goodwillie_calculus_excisive_functors_and_derivatives.md",
+          "title": "Chapter 39 — Goodwillie Calculus, Excisive Functors, and Derivatives of Functors"
+        },
+        "42-factorization-homology-en-algebras-and-nonabelian-poincare-duality": {
+          "file": "locales/en/42_factorization_homology_en_algebras_and_nonabelian_poincare_duality.md",
+          "title": "Chapter 42 — Factorization Homology, Eₙ-Algebras, and Nonabelian Poincaré Duality"
+        },
+        "48-higher-morita-traces-and-en-koszul-duality": {
+          "file": "locales/en/48_higher_morita_traces_and_en_koszul_duality.md",
+          "title": "Chapter 48 — Higher Morita Theory, Traces, and Eₙ-Koszul Duality"
+        },
+        "31-perverse-sheaves-recollement-and-t-structures": {
+          "file": "locales/en/31_perverse_sheaves_recollement_and_t_structures.md",
+          "title": "Chapter 31 — Perverse Sheaves, Recollement, and t-Structures"
+        },
+        "33-d-modules-riemann-hilbert-and-de-rham-functors": {
+          "file": "locales/en/33_d_modules_riemann_hilbert_and_de_rham_functors.md",
+          "title": "Chapter 33 — D-Modules, Riemann–Hilbert, and the de Rham Functor"
+        },
+        "47-stratified-homotopy-exit-path-categories-and-constructible-sheaves": {
+          "file": "locales/en/47_stratified_homotopy_exit_path_categories_and_constructible_sheaves.md",
+          "title": "Chapter 47 — Stratified Homotopy, Exit-Path Categories, and Constructible Sheaves"
+        },
+        "34-derived-algebraic-geometry-cotangent-complexes-and-spectral-stacks": {
+          "file": "locales/en/34_derived_algebraic_geometry_cotangent_complexes_and_spectral_stacks.md",
+          "title": "Chapter 34 — Derived Algebraic Geometry, the Cotangent Complex, and Spectral Stacks"
+        },
+        "36-tannaka-duality-affine-group-schemes-and-higher-reconstruction": {
+          "file": "locales/en/36_tannaka_duality_affine_group_schemes_and_higher_reconstruction.md",
+          "title": "Chapter 36 — Tannaka Duality, Affine Group Schemes, and Higher Reconstruction"
+        },
+        "40-motivic-homotopy-a1-localization-and-six-operations": {
+          "file": "locales/en/40_motivic_homotopy_a1_localization_and_six_operations.md",
+          "title": "Chapter 40 — Motivic Homotopy, 𝔸¹-Localization, and the Six Operations"
+        },
+        "43-condensed-sets-solid-modules-and-analytic-categories": {
+          "file": "locales/en/43_condensed_sets_solid_modules_and_analytic_categories.md",
+          "title": "Chapter 43 — Condensed Sets, Solid Modules, and Analytic Categories"
+        },
+        "41-categorical-logic-dependent-type-theory-and-univalence": {
+          "file": "locales/en/41_categorical_logic_dependent_type_theory_and_univalence.md",
+          "title": "Chapter 41 — Categorical Logic, Dependent Type Theory, and Univalence"
+        },
+        "45-exact-completions-relations-allegories-and-regular-logic": {
+          "file": "locales/en/45_exact_completions_relations_allegories_and_regular_logic.md",
+          "title": "Chapter 45 — Exact Completions, Relations, Allegories, and Regular Logic"
+        },
+        "44-syntactic-categories-classifying-toposes-and-tripos": {
+          "file": "locales/en/44_syntactic_categories_classifying_toposes_and_tripos.md",
+          "title": "Chapter 44 — Syntactic Categories, Classifying Toposes, and Triposes"
+        },
+        "55-sketches-doctrines-and-categorical-theories": {
+          "file": "locales/en/55_sketches_doctrines_and_categorical_theories.md",
+          "title": "Chapter 55 — Sketches, Doctrines, and Categorical Theories"
+        },
+        "52-polynomial-functors-species-analytic-functors-and-w-types": {
+          "file": "locales/en/52_polynomial_functors_species_analytic_functors_and_w_types.md",
+          "title": "Chapter 52 — Polynomial Functors, Species, Analytic Functors, and W-Types"
+        },
+        "46-cohesive-toposes-modalities-and-differential-cohesion": {
+          "file": "locales/en/46_cohesive_toposes_modalities_and_differential_cohesion.md",
+          "title": "Chapter 46 — Cohesive Toposes, Modalities, and de Rham Reflection"
+        },
+        "a-universes-and-size": {
+          "file": "locales/en/A_universes_and_size.md",
+          "title": "Appendix A — Set-Theoretic Universes and Size"
+        },
+        "b-simplex-category-and-nerve-details": {
+          "file": "locales/en/B_simplex_category_and_nerve_details.md",
+          "title": "Appendix B — The Simplex Category and Details of the Nerve"
+        },
+        "c-universal-property-templates": {
+          "file": "locales/en/C_universal_property_templates.md",
+          "title": "Appendix C — Proof Templates for Common Universal Properties"
+        },
+        "d-theorem-source-index": {
+          "file": "locales/en/D_theorem_source_index.md",
+          "title": "Appendix D — Theorem Reference Index"
+        },
+        "e-higher-categorical-technical-models": {
+          "file": "locales/en/E_higher_categorical_technical_models.md",
+          "title": "Appendix E — Technical Models for Higher Categories"
+        },
+        "comprehensive-exercises": {
+          "file": "locales/en/COMPREHENSIVE_EXERCISES.md",
+          "title": "Comprehensive Problems"
+        },
+        "comprehensive-solutions": {
+          "file": "locales/en/COMPREHENSIVE_SOLUTIONS.md",
+          "title": "Solutions to the Comprehensive Problems"
+        },
+        "solutions": {
+          "file": "locales/en/SOLUTIONS.md",
+          "title": "Solutions to the Category Theory Exercises"
+        },
+        "notation": {
+          "file": "locales/en/NOTATION.md",
+          "title": "Notation"
+        },
+        "term-index": {
+          "file": "locales/en/TERM_INDEX.md",
+          "title": "Index of Terms"
+        },
+        "sources": {
+          "file": "locales/en/SOURCES.md",
+          "title": "References"
+        },
+        "chapter-source-notes": {
+          "file": "locales/en/CHAPTER_SOURCE_NOTES.md",
+          "title": "Chapter Source Notes"
+        },
+        "theorem-dependencies": {
+          "file": "locales/en/THEOREM_DEPENDENCIES.md",
+          "title": "Dependencies on External Theorems"
+        }
+      }
+    }
+  }
 }

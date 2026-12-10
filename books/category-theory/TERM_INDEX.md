@@ -154,7 +154,7 @@
 | $0$-截断对象 | 0-truncated object | [第二十一章](21_higher_topos_theory.md) | 映射对象离散的 higher topos 对象 |
 | effective epimorphism | effective epimorphism | [第二十一章](21_higher_topos_theory.md) | Čech nerve 的几何实现恢复目标的覆盖态射 |
 | Postnikov 塔 | Postnikov tower | [第二十一章](21_higher_topos_theory.md) | 由截断对象逐层近似高阶对象 |
-| hypercompletion | hypercompletion | [第二十一章](21_higher_topos_theory.md) | 强制对象由 Postnikov 塔恢复的左正合局部化 |
+| hypercompletion | hypercompletion | [第二十一章](21_higher_topos_theory.md) | 倒置所有无穷连通态射的左正合可达局部化；在站点的层范畴中，其局部对象是满足超下降的超层 |
 | $\infty$-几何态射 | geometric morphism of $\infty$-topoi | [第二十一章](21_higher_topos_theory.md) | inverse image 左正合的 $\infty$-topos 伴随 |
 | 预层 $\infty$-范畴 | presheaf $\infty$-category | [第二十三章](23_presentable_infinity_categories_and_localizations.md) | $\mathcal P(C)=\operatorname{Fun}(C^{op},\mathcal S)$ |
 | presentable $\infty$-category | presentable $\infty$-category | [第二十三章](23_presentable_infinity_categories_and_localizations.md) | 可达且余完备的 $\infty$-范畴 |
