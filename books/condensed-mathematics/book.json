@@ -1,0 +1,977 @@
+{
+  "formatVersion": 1,
+  "id": "condensed-mathematics",
+  "title": "凝聚数学讲义",
+  "description": "四卷中文教材，从凝聚集合、投射分解和 solid 张量到解析环、liquid 空间与复几何，附计算和习题解答。",
+  "author": "Dr. Stochastic Parrot",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "components": {},
+  "chapters": [
+    {
+      "id": "readme",
+      "file": "README.md"
+    },
+    {
+      "id": "volume-1-readme",
+      "file": "volume-1/README.md",
+      "title": "本卷导读",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-00-preface-and-plan",
+      "file": "volume-1/00_preface_and_plan.md",
+      "title": "序章：为什么需要凝聚数学",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-01-sites-and-sheaves",
+      "file": "volume-1/01_sites_and_sheaves.md",
+      "title": "第一章：站点、覆盖与 sheaf 条件",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-02-compact-hausdorff-and-profinite",
+      "file": "volume-1/02_compact_hausdorff_and_profinite.md",
+      "title": "第二章：紧 Hausdorff 空间与 profinite 空间",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-03-condensed-sets",
+      "file": "volume-1/03_condensed_sets.md",
+      "title": "第三章：凝聚集合",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-04-condensed-abelian-groups",
+      "file": "volume-1/04_condensed_abelian_groups.md",
+      "title": "第四章：凝聚阿贝尔群",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-05-comparison-of-test-sites",
+      "file": "volume-1/05_comparison_of_test_sites.md",
+      "title": "第五章：测试站点的比较",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-06-extremally-disconnected-spaces",
+      "file": "volume-1/06_extremally_disconnected_spaces.md",
+      "title": "第六章：极不连通空间",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-07-free-objects-and-projectives",
+      "file": "volume-1/07_free_objects_and_projectives.md",
+      "title": "第七章：自由对象与投射生成元",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-08-exactness-and-first-ext",
+      "file": "volume-1/08_exactness_and_first_ext.md",
+      "title": "第八章：正合性检测与第一层 Ext",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-09-tensor-products-and-condensed-rings",
+      "file": "volume-1/09_tensor_products_and_condensed_rings.md",
+      "title": "第九章：张量积与凝聚环",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-10-condensed-modules",
+      "file": "volume-1/10_condensed_modules.md",
+      "title": "第十章：凝聚模",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-11-derived-tensor-and-tor",
+      "file": "volume-1/11_derived_tensor_and_tor.md",
+      "title": "第十一章：派生张量积与 Tor",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-12-solid-abelian-groups",
+      "file": "volume-1/12_solid_abelian_groups.md",
+      "title": "第十二章：固体阿贝尔群",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-13-solid-tensor-products",
+      "file": "volume-1/13_solid_tensor_products.md",
+      "title": "第十三章：固体张量积",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-14-analytic-rings",
+      "file": "volume-1/14_analytic_rings.md",
+      "title": "第十四章：解析环",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-15-globalization-and-duality",
+      "file": "volume-1/15_globalization_and_duality.md",
+      "title": "第十五章：全局化与相干对偶纲要",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-solutions",
+      "file": "volume-1/SOLUTIONS.md",
+      "title": "习题解答",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-a-universes-and-size",
+      "file": "volume-1/A_universes_and_size.md",
+      "title": "附录 A：集合论层级、基数截断与小性",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-b-site-comparison-theorem",
+      "file": "volume-1/B_site_comparison_theorem.md",
+      "title": "附录 B：站点比较定理",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-c-sheaves-of-abelian-groups",
+      "file": "volume-1/C_sheaves_of_abelian_groups.md",
+      "title": "附录 C：阿贝尔群值 sheaf 的范畴性质",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-d-stone-gleason",
+      "file": "volume-1/D_stone_gleason.md",
+      "title": "附录 D：Stone 对偶与 Gleason cover",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-e-sheaf-modules-and-internal-hom",
+      "file": "volume-1/E_sheaf_modules_and_internal_hom.md",
+      "title": "附录 E：sheaf 模、内部 Hom 与派生张量",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-f-nobeling-and-solid-calculations",
+      "file": "volume-1/F_nobeling_and_solid_calculations.md",
+      "title": "附录 F：Nöbeling 定理与 solid 计算",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-g-basic-ext-and-tor-calculations",
+      "file": "volume-1/G_basic_ext_and_tor_calculations.md",
+      "title": "附录 G：基本 Ext 与 Tor 计算",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-h-exact-sheafification-and-derived-tools",
+      "file": "volume-1/H_exact_sheafification_and_derived_tools.md",
+      "title": "附录 H：正合 sheafification 与派生工具",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-i-horseshoe-and-derived-functor-formalism",
+      "file": "volume-1/I_horseshoe_and_derived_functor_formalism.md",
+      "title": "附录 I：Horseshoe 引理与导出函子形式",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-j-regular-open-and-gleason-cover-details",
+      "file": "volume-1/J_regular_open_and_gleason_cover_details.md",
+      "title": "附录 J：Regular open 代数与 Gleason cover 细节",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-k-ed-cover-detection-and-effective-epimorphisms",
+      "file": "volume-1/K_ed_cover_detection_and_effective_epimorphisms.md",
+      "title": "附录 K：ED 覆盖检测与有效满射",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-l-boundary-examples-and-counterexamples",
+      "file": "volume-1/L_boundary_examples_and_counterexamples.md",
+      "title": "附录 L：边界例子与反例",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-m-worked-ext-tor-examples",
+      "file": "volume-1/M_worked_ext_tor_examples.md",
+      "title": "附录 M：Ext 与 Tor 工作例题",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-n-stone-duality-full-proof",
+      "file": "volume-1/N_stone_duality_full_proof.md",
+      "title": "附录 N：Stone 对偶的完整证明链",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-o-gleason-projectivity-modules",
+      "file": "volume-1/O_gleason_projectivity_modules.md",
+      "title": "附录 O：Gleason 投射性定理的证明模块",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-p-nobeling-proof-modules",
+      "file": "volume-1/P_nobeling_proof_modules.md",
+      "title": "附录 P：Nöbeling 定理的证明模块",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-notation",
+      "file": "volume-1/NOTATION.md",
+      "title": "符号约定",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-1-sources",
+      "file": "volume-1/SOURCES.md",
+      "title": "资料源",
+      "volume": "volume-1"
+    },
+    {
+      "id": "volume-2-readme",
+      "file": "volume-2/README.md",
+      "title": "本卷导读",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-00-preface-and-scope",
+      "file": "volume-2/00_preface_and_scope.md",
+      "title": "序章：第二卷的主题和边界",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-01-solid-derived-categories",
+      "file": "volume-2/01_solid_derived_categories.md",
+      "title": "第一章：solid 派生范畴",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-02-solid-rings-and-modules",
+      "file": "volume-2/02_solid_rings_and_modules.md",
+      "title": "第二章：solid 环与 solid 模",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-03-analytic-rings-formal-conditions",
+      "file": "volume-2/03_analytic_rings_formal_conditions.md",
+      "title": "第三章：解析环的正式条件",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-04-analyticization-and-bousfield-localization",
+      "file": "volume-2/04_analyticization_and_bousfield_localization.md",
+      "title": "第四章：解析化与 Bousfield localization",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-05-liquid-vector-spaces",
+      "file": "volume-2/05_liquid_vector_spaces.md",
+      "title": "第五章：Liquid 向量空间入口",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-06-discrete-huber-pairs-and-analytic-rings",
+      "file": "volume-2/06_discrete_huber_pairs_and_analytic_rings.md",
+      "title": "第六章：离散 Huber pair 与解析环",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-07-coherent-duality-and-f-shriek",
+      "file": "volume-2/07_coherent_duality_and_f_shriek.md",
+      "title": "第七章：紧支撑推前、投影公式与相干对偶",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-08-complex-geometry-language",
+      "file": "volume-2/08_complex_geometry_language.md",
+      "title": "第八章：复几何应用的范畴语言",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-solutions",
+      "file": "volume-2/SOLUTIONS.md",
+      "title": "习题解答",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-a-input-theorems-and-proof-roadmap",
+      "file": "volume-2/A_input_theorems_and_proof_roadmap.md",
+      "title": "附录 A：输入定理与证明路线",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-b-worked-examples-and-type-checks",
+      "file": "volume-2/B_worked_examples_and_type_checks.md",
+      "title": "附录 B：例子与类型检查",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-c-bousfield-localization-formalism",
+      "file": "volume-2/C_bousfield_localization_formalism.md",
+      "title": "附录 C：Bousfield localization 与解析化的形式定理",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-d-precise-input-theorem-register",
+      "file": "volume-2/D_precise_input_theorem_register.md",
+      "title": "附录 D：第二卷输入定理登记表",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-e-localization-technical-lemmas",
+      "file": "volume-2/E_localization_technical_lemmas.md",
+      "title": "附录 E：局部化技术引理",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-f-adjoint-functor-and-projection-formula",
+      "file": "volume-2/F_adjoint_functor_and_projection_formula.md",
+      "title": "附录 F：伴随函子与投影公式的形式骨架",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-g-cech-descent-and-totalization",
+      "file": "volume-2/G_cech_descent_and_totalization.md",
+      "title": "附录 G：Cech 下降与 totalization",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-h-compact-generation-and-generator-tests",
+      "file": "volume-2/H_compact_generation_and_generator_tests.md",
+      "title": "附录 H：紧生成、局部化子范畴与生成元检验",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-i-analytic-ring-axioms-and-failure-modes",
+      "file": "volume-2/I_analytic_ring_axioms_and_failure_modes.md",
+      "title": "附录 I：解析环公理检查表与失败模式",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-j-liquid-banach-frechet-boundaries",
+      "file": "volume-2/J_liquid_banach_frechet_boundaries.md",
+      "title": "附录 J：Liquid、Banach 与 Fréchet 的边界",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-k-monoidal-bousfield-localization-details",
+      "file": "volume-2/K_monoidal_bousfield_localization_details.md",
+      "title": "附录 K：幺半 Bousfield 局部化细节",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-l-closed-monoidal-localization-and-internal-hom",
+      "file": "volume-2/L_closed_monoidal_localization_and_internal_hom.md",
+      "title": "附录 L：闭幺半局部化与内部 Hom",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-m-solid-localization-generation-and-completion",
+      "file": "volume-2/M_solid_localization_generation_and_completion.md",
+      "title": "附录 M：Solid localization 的生成、反射与完备化口径",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-n-analytic-descent-and-rational-localization-obligations",
+      "file": "volume-2/N_analytic_descent_and_rational_localization_obligations.md",
+      "title": "附录 N：Analytic descent 与 rational localization 的证明义务",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-o-presentable-localization-and-exactness",
+      "file": "volume-2/O_presentable_localization_and_exactness.md",
+      "title": "附录 O：可展示稳定局部化与正合性",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-p-liquid-frechet-complexes-and-closed-range",
+      "file": "volume-2/P_liquid_frechet_complexes_and_closed_range.md",
+      "title": "附录 P：Liquid、Fréchet 复形与闭值域",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-q-solid-main-theorem-package",
+      "file": "volume-2/Q_solid_main_theorem_package.md",
+      "title": "附录 Q：Solid 主定理包",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-r-analytic-main-theorem-package",
+      "file": "volume-2/R_analytic_main_theorem_package.md",
+      "title": "附录 R：Analytic 主定理包",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-s-liquid-main-theorem-package",
+      "file": "volume-2/S_liquid_main_theorem_package.md",
+      "title": "附录 S：Liquid 主定理包",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-t-mainline-closure-theorem",
+      "file": "volume-2/T_mainline_closure_theorem.md",
+      "title": "附录 T：Solid、Analytic 与 Liquid 的统一闭包",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-v-solidification-reflection-proof",
+      "file": "volume-2/V_solidification_reflection_proof.md",
+      "title": "附录 V：Solidification 反射存在性的证明模块",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-w-solid-tensor-ideal-proof-modules",
+      "file": "volume-2/W_solid_tensor_ideal_proof_modules.md",
+      "title": "附录 W：Solid 核张量理想性的证明模块",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-x-analytic-localization-proof-modules",
+      "file": "volume-2/X_analytic_localization_proof_modules.md",
+      "title": "附录 X：Analytic localization 的证明模块",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-y-rational-descent-proof-modules",
+      "file": "volume-2/Y_rational_descent_proof_modules.md",
+      "title": "附录 Y：Rational descent 的证明模块",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-z-liquid-realization-proof-modules",
+      "file": "volume-2/Z_liquid_realization_proof_modules.md",
+      "title": "附录 Z：经典空间到 Liquid 对象的证明模块",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-aa-scholze-clausen-scholze-core-theorem-atlas",
+      "file": "volume-2/AA_scholze_clausen_scholze_core_theorem_atlas.md",
+      "title": "附录 AA：Scholze 与 Clausen-Scholze 核心定理图谱",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-notation",
+      "file": "volume-2/NOTATION.md",
+      "title": "符号约定",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-2-sources",
+      "file": "volume-2/SOURCES.md",
+      "title": "资料源",
+      "volume": "volume-2"
+    },
+    {
+      "id": "volume-3-readme",
+      "file": "volume-3/README.md",
+      "title": "本卷导读",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-00-preface-and-goals",
+      "file": "volume-3/00_preface_and_goals.md",
+      "title": "序章：从函数空间到复几何定理",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-01-complex-analytic-spaces-condensed-language",
+      "file": "volume-3/01_complex_analytic_spaces_condensed_language.md",
+      "title": "第一章：复解析空间的凝聚语言",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-02-coherent-sheaves-and-derived-categories",
+      "file": "volume-3/02_coherent_sheaves_and_derived_categories.md",
+      "title": "第二章：相干层、perfect 复形与点支撑例子",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-03-dolbeault-complexes-and-liquid-modules",
+      "file": "volume-3/03_dolbeault_complexes_and_liquid_modules.md",
+      "title": "第三章：Dolbeault resolution 与 liquid 复形",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-04-finiteness-of-coherent-cohomology",
+      "file": "volume-3/04_finiteness_of_coherent_cohomology.md",
+      "title": "第四章：相干上同调为何变成有限维",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-05-serre-duality",
+      "file": "volume-3/05_serre_duality.md",
+      "title": "第五章：从积分配对到 Serre 对偶",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-06-gaga",
+      "file": "volume-3/06_gaga.md",
+      "title": "第六章：Properness、解析化与 derived GAGA",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-07-hirzebruch-riemann-roch",
+      "file": "volume-3/07_hirzebruch_riemann_roch.md",
+      "title": "第七章：Euler 特征数、特征类与 Riemann–Roch",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-08-six-functors-and-outlook",
+      "file": "volume-3/08_six_functors_and_outlook.md",
+      "title": "第八章：紧支撑推前、换基与对偶",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-solutions",
+      "file": "volume-3/SOLUTIONS.md",
+      "title": "习题解答",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-a-proof-roadmap-for-complex-geometry",
+      "file": "volume-3/A_proof_roadmap_for_complex_geometry.md",
+      "title": "附录 A：复几何定理的证明路线",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-b-classical-to-condensed-dictionary",
+      "file": "volume-3/B_classical_to_condensed_dictionary.md",
+      "title": "附录 B：经典语言与凝聚语言对照",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-c-stein-cech-and-coherent-resolutions",
+      "file": "volume-3/C_stein_cech_and_coherent_resolutions.md",
+      "title": "附录 C：Stein、Cech 与相干分解",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-d-dolbeault-and-serre-calculations",
+      "file": "volume-3/D_dolbeault_and_serre_calculations.md",
+      "title": "附录 D：Dolbeault 与 Serre 对偶计算模型",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-e-gaga-and-riemann-roch-examples",
+      "file": "volume-3/E_gaga_and_riemann_roch_examples.md",
+      "title": "附录 E：GAGA 与 Riemann-Roch 例子",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-f-classical-complex-geometry-prerequisites",
+      "file": "volume-3/F_classical_complex_geometry_prerequisites.md",
+      "title": "附录 F：经典复几何输入定理的精确形式",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-g-dependency-chain-for-complex-geometry",
+      "file": "volume-3/G_dependency_chain_for_complex_geometry.md",
+      "title": "附录 G：复几何主定理的依赖链",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-h-p1-line-bundle-cech-calculation",
+      "file": "volume-3/H_p1_line_bundle_cech_calculation.md",
+      "title": "附录 H：射影直线线丛上同调的 Čech 计算",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-i-cech-hypercohomology-and-spectral-sequences",
+      "file": "volume-3/I_cech_hypercohomology_and_spectral_sequences.md",
+      "title": "附录 I：Čech 超上同调与谱序列",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-j-serre-duality-formalism",
+      "file": "volume-3/J_serre_duality_formalism.md",
+      "title": "附录 J：Serre 对偶的形式证明层",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-k-gaga-and-riemann-roch-formal-consequences",
+      "file": "volume-3/K_gaga_and_riemann_roch_formal_consequences.md",
+      "title": "附录 K：GAGA 与 Riemann-Roch 的形式推论",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-l-fredholm-hodge-finiteness",
+      "file": "volume-3/L_fredholm_hodge_finiteness.md",
+      "title": "附录 L：Fredholm-Hodge 有限性的形式证明层",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-m-finite-resolutions-and-spectral-sequence-finiteness",
+      "file": "volume-3/M_finite_resolutions_and_spectral_sequence_finiteness.md",
+      "title": "附录 M：有限分解、谱序列与有限性边界",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-n-fine-sheaves-and-dolbeault-resolution-details",
+      "file": "volume-3/N_fine_sheaves_and_dolbeault_resolution_details.md",
+      "title": "附录 N：Fine sheaf 与 Dolbeault resolution 细节",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-o-vector-bundle-to-coherent-serre-formal-reduction",
+      "file": "volume-3/O_vector_bundle_to_coherent_serre_formal_reduction.md",
+      "title": "附录 O：从向量丛对偶到相干层 Ext-Serre 形式",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-p-characteristic-classes-and-riemann-roch-algebra",
+      "file": "volume-3/P_characteristic_classes_and_riemann_roch_algebra.md",
+      "title": "附录 P：特征类、Chern character 与 Riemann-Roch 的形式代数",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-q-gaga-properness-and-derived-comparison-details",
+      "file": "volume-3/Q_gaga_properness_and_derived_comparison_details.md",
+      "title": "附录 Q：GAGA 的 properness、反例与导出比较细节",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-r-dolbeault-local-poincare-details",
+      "file": "volume-3/R_dolbeault_local_poincare_details.md",
+      "title": "附录 R：Dolbeault 局部正合的解析骨架",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-s-projective-space-cohomology-bott-basic",
+      "file": "volume-3/S_projective_space_cohomology_bott_basic.md",
+      "title": "附录 S：射影空间上线丛上同调的单项式计算",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-t-projective-space-serre-duality",
+      "file": "volume-3/T_projective_space_serre_duality.md",
+      "title": "附录 T：射影空间上线丛的 Serre 对偶",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-u-hrr-for-projective-space-line-bundles",
+      "file": "volume-3/U_hrr_for_projective_space_line_bundles.md",
+      "title": "附录 U：射影空间线丛的 Hirzebruch-Riemann-Roch",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-v-stein-cartan-and-coherent-sheaf-tools",
+      "file": "volume-3/V_stein_cartan_and_coherent_sheaf_tools.md",
+      "title": "附录 V：Stein、Cartan 定理与相干层工具",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-w-regular-local-rings-and-coherent-resolutions",
+      "file": "volume-3/W_regular_local_rings_and_coherent_resolutions.md",
+      "title": "附录 W：正则局部环与相干层有限分解",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-x-finiteness-from-vector-bundle-cases",
+      "file": "volume-3/X_finiteness_from_vector_bundle_cases.md",
+      "title": "附录 X：从向量丛情形传播相干上同调有限性",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-y-projective-gaga-proof-architecture",
+      "file": "volume-3/Y_projective_gaga_proof_architecture.md",
+      "title": "附录 Y：Projective GAGA 的证明结构",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-z-elliptic-complexes-and-hodge-theorem",
+      "file": "volume-3/Z_elliptic_complexes_and_hodge_theorem.md",
+      "title": "附录 Z：椭圆复形与 Hodge 定理接口",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-aa-vector-bundle-serre-duality-from-hodge",
+      "file": "volume-3/AA_vector_bundle_serre_duality_from_hodge.md",
+      "title": "附录 AA：由 Hodge 理论推出向量丛 Serre 对偶",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-ab-cartan-theorems-proof-modules",
+      "file": "volume-3/AB_cartan_theorems_proof_modules.md",
+      "title": "附录 AB：Cartan A/B 的证明模块",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-ac-grauert-direct-image-and-finiteness",
+      "file": "volume-3/AC_grauert_direct_image_and_finiteness.md",
+      "title": "附录 AC：Grauert 直接像定理与有限性",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-ad-dualizing-complex-and-general-serre-duality",
+      "file": "volume-3/AD_dualizing_complex_and_general_serre_duality.md",
+      "title": "附录 AD：Dualizing complex 与一般 Serre 对偶",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-ae-grothendieck-riemann-roch-general-formalism",
+      "file": "volume-3/AE_grothendieck_riemann_roch_general_formalism.md",
+      "title": "附录 AE：Grothendieck-Riemann-Roch 的一般形式",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-af-weierstrass-oka-coherence-local-algebra",
+      "file": "volume-3/AF_weierstrass_oka_coherence_local_algebra.md",
+      "title": "附录 AF：Weierstrass 与 Oka coherence 的局部代数",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-ag-runge-cousin-and-cartan-b-mechanism",
+      "file": "volume-3/AG_runge_cousin_and_cartan_b_mechanism.md",
+      "title": "附录 AG：Runge、Cousin 与 Cartan B 的机制",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-ah-hormander-l2-and-stein-vanishing",
+      "file": "volume-3/AH_hormander_l2_and_stein_vanishing.md",
+      "title": "附录 AH：Hörmander L² 方法与 Stein 消没",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-ai-projective-gaga-graded-module-details",
+      "file": "volume-3/AI_projective_gaga_graded_module_details.md",
+      "title": "附录 AI：Projective GAGA 的 graded module 细节",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-aj-grothendieck-duality-construction-obligations",
+      "file": "volume-3/AJ_grothendieck_duality_construction_obligations.md",
+      "title": "附录 AJ：Grothendieck duality 的构造义务",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-ak-deformation-to-normal-cone-and-grr-modules",
+      "file": "volume-3/AK_deformation_to_normal_cone_and_grr_modules.md",
+      "title": "附录 AK：Deformation to the normal cone 与 GRR 证明模块",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-al-weierstrass-division-estimates",
+      "file": "volume-3/AL_weierstrass_division_estimates.md",
+      "title": "附录 AL：Weierstrass 除法的估计形式",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-am-hormander-basic-estimate-and-closed-range",
+      "file": "volume-3/AM_hormander_basic_estimate_and_closed_range.md",
+      "title": "附录 AM：Hörmander 基本估计与闭值域步骤",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-an-grauert-banach-complex-and-direct-images",
+      "file": "volume-3/AN_grauert_banach_complex_and_direct_images.md",
+      "title": "附录 AN：Grauert 定理的 Banach 复形证明模块",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-ao-formal-functions-and-gaga-algebraization",
+      "file": "volume-3/AO_formal_functions_and_gaga_algebraization.md",
+      "title": "附录 AO：形式函数、形式 GAGA 与代数化",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-ap-grr-localization-and-pushforward-compatibility",
+      "file": "volume-3/AP_grr_localization_and_pushforward_compatibility.md",
+      "title": "附录 AP：GRR 的局部化与推前相容",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-aq-main-theorem-package-and-condensed-closure",
+      "file": "volume-3/AQ_main_theorem_package_and_condensed_closure.md",
+      "title": "附录 AQ：复几何主定理包与凝聚闭包",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-ar-clausen-scholze-complex-geometry-core-theorem-atlas",
+      "file": "volume-3/AR_clausen_scholze_complex_geometry_core_theorem_atlas.md",
+      "title": "附录 AR：Clausen-Scholze 复几何核心定理图谱",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-notation",
+      "file": "volume-3/NOTATION.md",
+      "title": "符号约定",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-3-sources",
+      "file": "volume-3/SOURCES.md",
+      "title": "资料源",
+      "volume": "volume-3"
+    },
+    {
+      "id": "volume-4-readme",
+      "file": "volume-4/README.md",
+      "title": "本卷导读",
+      "volume": "volume-4"
+    },
+    {
+      "id": "volume-4-00-preface-and-scope",
+      "file": "volume-4/00_preface_and_scope.md",
+      "title": "序章：把定义变成可复核计算",
+      "volume": "volume-4"
+    },
+    {
+      "id": "volume-4-01-formalized-condensed-mathematics",
+      "file": "volume-4/01_formalized_condensed_mathematics.md",
+      "title": "第一章：匹配族的机器可检规格",
+      "volume": "volume-4"
+    },
+    {
+      "id": "volume-4-02-site-and-sheaf-computations",
+      "file": "volume-4/02_site_and_sheaf_computations.md",
+      "title": "第二章：站点、覆盖与 sheaf 条件的计算",
+      "volume": "volume-4"
+    },
+    {
+      "id": "volume-4-03-ext-tor-computation-templates",
+      "file": "volume-4/03_ext_tor_computation_templates.md",
+      "title": "第三章：Ext 与 Tor 的投射分解计算",
+      "volume": "volume-4"
+    },
+    {
+      "id": "volume-4-04-solid-tensor-examples",
+      "file": "volume-4/04_solid_tensor_examples.md",
+      "title": "第四章：solid 张量积例子",
+      "volume": "volume-4"
+    },
+    {
+      "id": "volume-4-05-analytic-ring-examples",
+      "file": "volume-4/05_analytic_ring_examples.md",
+      "title": "第五章：从 Dirac 组合到测度",
+      "volume": "volume-4"
+    },
+    {
+      "id": "volume-4-06-liquid-functional-analysis-examples",
+      "file": "volume-4/06_liquid_functional_analysis_examples.md",
+      "title": "第六章：liquid 化中的连续性与正合性",
+      "volume": "volume-4"
+    },
+    {
+      "id": "volume-4-07-pro-etale-and-condensed",
+      "file": "volume-4/07_pro_etale_and_condensed.md",
+      "title": "第七章：两个站点上的投射局部对象",
+      "volume": "volume-4"
+    },
+    {
+      "id": "volume-4-08-catalogue-and-open-problems",
+      "file": "volume-4/08_catalogue_and_open_problems.md",
+      "title": "第八章：凝聚谱、解析局部化与六函子",
+      "volume": "volume-4"
+    },
+    {
+      "id": "volume-4-solutions",
+      "file": "volume-4/SOLUTIONS.md",
+      "title": "习题解答",
+      "volume": "volume-4"
+    },
+    {
+      "id": "volume-4-a-formalization-blueprints",
+      "file": "volume-4/A_formalization_blueprints.md",
+      "title": "附录 A：凝聚计算的形式化路线",
+      "volume": "volume-4"
+    },
+    {
+      "id": "volume-4-b-worked-solutions-and-computations",
+      "file": "volume-4/B_worked_solutions_and_computations.md",
+      "title": "附录 B：练习解答与计算样板",
+      "volume": "volume-4"
+    },
+    {
+      "id": "volume-4-c-solid-analytic-liquid-type-checks",
+      "file": "volume-4/C_solid_analytic_liquid_type_checks.md",
+      "title": "附录 C：solid、analytic、liquid 的类型检查",
+      "volume": "volume-4"
+    },
+    {
+      "id": "volume-4-d-pro-etale-comparison-details",
+      "file": "volume-4/D_pro_etale_comparison_details.md",
+      "title": "附录 D：pro-etale 与凝聚数学的比较细节",
+      "volume": "volume-4"
+    },
+    {
+      "id": "volume-4-e-current-directions-pyknotic-and-homotopy",
+      "file": "volume-4/E_current_directions_pyknotic_and_homotopy.md",
+      "title": "附录 E：当代方向、pyknotic 对象与凝聚同伦",
+      "volume": "volume-4"
+    },
+    {
+      "id": "volume-4-f-formal-proof-obligations-for-condensed-basics",
+      "file": "volume-4/F_formal_proof_obligations_for_condensed_basics.md",
+      "title": "附录 F：凝聚基础的形式化证明义务",
+      "volume": "volume-4"
+    },
+    {
+      "id": "volume-4-g-condensed-spectra-and-pyknotic-interfaces",
+      "file": "volume-4/G_condensed_spectra_and_pyknotic_interfaces.md",
+      "title": "附录 G：凝聚谱、pyknotic 接口与同伦方向",
+      "volume": "volume-4"
+    },
+    {
+      "id": "volume-4-notation",
+      "file": "volume-4/NOTATION.md",
+      "title": "符号约定",
+      "volume": "volume-4"
+    },
+    {
+      "id": "volume-4-sources",
+      "file": "volume-4/SOURCES.md",
+      "title": "资料源",
+      "volume": "volume-4"
+    },
+    {
+      "id": "glossary",
+      "file": "GLOSSARY.md"
+    },
+    {
+      "id": "theorem-index",
+      "file": "THEOREM_INDEX.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    },
+    {
+      "id": "input-theorem-register",
+      "file": "INPUT_THEOREM_REGISTER.md"
+    },
+    {
+      "id": "dependency-graph",
+      "file": "DEPENDENCY_GRAPH.md"
+    },
+    {
+      "id": "mainline-architecture",
+      "file": "MAINLINE_ARCHITECTURE.md"
+    }
+  ],
+  "volumes": [
+    {
+      "id": "volume-1",
+      "title": "卷一　凝聚数学基础"
+    },
+    {
+      "id": "volume-2",
+      "title": "卷二　Solid、Analytic 与 Liquid 结构"
+    },
+    {
+      "id": "volume-3",
+      "title": "卷三　复几何与相干对偶"
+    },
+    {
+      "id": "volume-4",
+      "title": "卷四　形式化、计算与例子"
+    }
+  ],
+  "source": {
+    "repository": "https://github.com/glenzli/curio",
+    "path": "books/condensed-mathematics"
+  }
+}
