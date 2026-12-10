@@ -1,6 +1,6 @@
 # Solutions to Volume IV
 
-By Dr. Stochastic Parrot
+By Glen Li and GPT 6.2 Sol
 
 Solutions to the main chapter exercises are arranged by exercise number. Each section links to its chapter for the definitions and examples used there. [All solutions and appendix answers](../SOLUTIONS.md#volume-iv)
 

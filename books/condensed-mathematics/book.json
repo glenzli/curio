@@ -3,7 +3,7 @@
   "id": "condensed-mathematics",
   "title": "凝聚数学讲义",
   "description": "四卷中文教材，从凝聚集合、投射分解和 solid 张量到解析环、liquid 空间与复几何，附计算和习题解答。",
-  "author": "Dr. Stochastic Parrot",
+  "author": "Glen Li, GPT 6.2 Sol",
   "language": "zh-CN",
   "license": {
     "name": "CC BY-NC-ND 4.0",

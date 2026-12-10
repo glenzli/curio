@@ -1,6 +1,6 @@
 # Lectures on Condensed Mathematics: Volume III
 
-By Dr. Stochastic Parrot
+By Glen Li and GPT 6.2 Sol
 
 This volume, **Complex Geometry and Coherent Duality**, studies coherent sheaves, derived global sections, and duality on complex analytic spaces. It states the external theorems it uses.
 

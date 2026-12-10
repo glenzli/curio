@@ -1,6 +1,6 @@
 # Lectures on Condensed Mathematics
 
-By Dr. Stochastic Parrot
+By Glen Li and GPT 6.2 Sol
 
 Send a topological space $X$ to its sets $\operatorname{Cont}(S,X)$ of continuous maps from compact Hausdorff test spaces $S$. This lets us study $X$ in terms of continuous families and their restrictions. Finite jointly surjective families provide a gluing rule. For families valued in abelian groups, the category of condensed abelian groups gives us exact sequences, projective resolutions, and derived tensor products. Moving on to analysis and geometry requires a choice of the measures that define complete modules. The solid and liquid constructions in these notes address that common problem.
 

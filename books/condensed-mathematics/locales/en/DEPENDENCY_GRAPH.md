@@ -1,6 +1,6 @@
 # Dependencies in Lectures on Condensed Mathematics
 
-By Dr. Stochastic Parrot
+By Glen Li and GPT 6.2 Sol
 
 This guide records proof dependencies across the four volumes and identifies the external theorems used by each result. The proofs themselves appear in the chapters and appendices.
 

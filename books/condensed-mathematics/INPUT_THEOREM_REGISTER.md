@@ -1,6 +1,6 @@
 # 外部输入定理登记表
 
-作者：Dr. Stochastic Parrot
+作者：Glen Li 和 GPT 6.2 Sol
 
 ## 目标
 

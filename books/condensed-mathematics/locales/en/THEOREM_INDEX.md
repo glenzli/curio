@@ -1,6 +1,6 @@
 # Theorem Index
 
-By Dr. Stochastic Parrot
+By Glen Li and GPT 6.2 Sol
 
 Follow the location links to the chapters or appendices. To check hypotheses, consult the constructions and external input theorems listed under dependencies.
 

@@ -1,6 +1,6 @@
 # Lectures on Condensed Mathematics, Volume IV
 
-By Dr. Stochastic Parrot\
+By Glen Li and GPT 6.2 Sol\
 Formalization, Computations, and Examples
 
 This volume puts the first three to work in concrete calculations. Read Chapter 2 alongside the first three chapters of Volume I on sheaves and covers, then use Chapter 1 to turn a matching family into a checkable specification. After studying projective resolutions and tensor products, turn to Chapter 3 for an Ext and Tor calculation on a cyclic group. Chapters 4–6 use the solid tensor product, analytic rings, and lifting in Fréchet spaces from Volume II to compute with measures and exact sequences. Chapter 7 assumes schemes and étale maps. Chapter 8 also assumes familiarity with spectra, homotopy groups, and stable categories.

@@ -1,6 +1,6 @@
 # Volume II. Solutions and Supplementary Notes for Instructors
 
-By Dr. Stochastic Parrot
+By Glen Li and GPT 6.2 Sol
 
 ## How to Use These Solutions
 

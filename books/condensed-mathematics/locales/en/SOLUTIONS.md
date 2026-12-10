@@ -1,6 +1,6 @@
 # Solutions to Lectures on Condensed Mathematics
 
-By Dr. Stochastic Parrot
+By Glen Li and GPT 6.2 Sol
 
 The chapter exercises are answered in each volume's solutions, in chapter order. Find appendix exercises by letter and exercise number. Longer solutions appear in the relevant volume.
 

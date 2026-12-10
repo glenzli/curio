@@ -1,6 +1,6 @@
 # 第三卷练习答案与教师手册补充
 
-作者：Dr. Stochastic Parrot
+作者：Glen Li 和 GPT 6.2 Sol
 
 ## 使用说明
 

@@ -1,6 +1,6 @@
 # Register of External Input Theorems
 
-By Dr. Stochastic Parrot
+By Glen Li and GPT 6.2 Sol
 
 ## Purpose
 

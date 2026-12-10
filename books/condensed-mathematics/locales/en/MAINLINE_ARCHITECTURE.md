@@ -1,6 +1,6 @@
 # How the Lectures Fit Together
 
-By Dr. Stochastic Parrot
+By Glen Li and GPT 6.2 Sol
 
 ## Dependencies in the main text
 

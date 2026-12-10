@@ -1,6 +1,6 @@
 # Solutions to Volume I
 
-By Dr. Stochastic Parrot
+By Glen Li and GPT 6.2 Sol
 
 ## How to use these solutions
 

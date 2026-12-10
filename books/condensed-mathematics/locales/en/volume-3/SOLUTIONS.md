@@ -1,6 +1,6 @@
 # Volume III: Solutions and Supplementary Proofs
 
-By Dr. Stochastic Parrot
+By Glen Li and GPT 6.2 Sol
 
 ## How to Use These Solutions
 
