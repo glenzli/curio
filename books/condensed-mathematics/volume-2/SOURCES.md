@@ -102,7 +102,6 @@
   复形语言。$\mathcal M_{<p}$ 及 membership 为 Scholze 与 Clausen–Scholze
   输入，闭值域 Fréchet 复形的上同调比较由命题 P.9 证明。
 - 附录 T 不引入新输入；它把附录 Q、R、S 合成为 solid/analytic/liquid 主线闭包定理，并规定第三卷应用这些结构时的类型检查规则。
-- 附录 U 不引入新输入；它按出版级标准审查第二卷主线的定义、输入、证明、边界、接口和练习答案状态。
 - 附录 V 使用 presentable localization theorem 和 $D(\mathbf{CondAb})$ 的可展示稳定性，把 solidification 反射存在性拆成集合生成局部化、Dirac-to-measure cone 正交和 Scholze 识别定理三部分；前两类形式后果书内证明，识别定理仍为 Scholze 输入。
 - 附录 W 使用 localizing subcategory 与张量理想的生成元判别，把 solid kernel 张量理想性归约为 profinite 测度张量计算；生成元判别书内证明，profinite 测度张量公式仍为 Scholze 输入。
 - 附录 X 使用附录 V、K 的局部化和幺半下降形式，把 analytic localization 分解为 analytic cone、反射局部化、analyticization 泛性质和 analytic tensor；analytic ring 公理推出张量相容仍为 Scholze 输入。

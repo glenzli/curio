@@ -17,8 +17,8 @@ Curio 收录我感兴趣、愿意长期研究，并与 AI 一起认真写成的�
 - [范畴论：从普通范畴到 ∞-范畴](books/category-theory/)
   从 Yoneda 引理、极限和伴随讲到拟范畴，并设稳定同伦、几何和逻辑专题，附 907 道习题及题解。
 
-- [凝聚数学讲义](books/condensed-mathematics/)
-  四卷中文教材，从凝聚集合、投射分解与 solid 张量讲到解析环、liquid 空间和复几何。
+- [凝聚数学讲义](books/condensed-mathematics/) · [English](books/condensed-mathematics/locales/en/)
+  四卷中英双语教材，从凝聚集合、投射分解与 solid 张量讲到解析环、liquid 空间和复几何。
   附 175 道正文题、324 道编号附录题及题解。
 
 ## 阅读与修订

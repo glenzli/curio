@@ -93,7 +93,6 @@ flowchart TD
 | Analytic 主定理包 | analyticization 泛性质、analytic 张量、Huber pair localization、descent 后果 | analytic 反射局部化 / rational Čech descent |
 | Liquid 主定理包 | 凝聚严格复形的 cohomology、Fredholm perfect 性、Dolbeault 类型闭合 | $p$-liquid analytic ring / classical-space membership / Fredholm-Hodge |
 | 第二卷统一闭包 | solid 与 liquid 作为不同 analytic rings 的接口和第三卷使用规则 | Solid/Analytic/Liquid 主定理包 |
-| 第二卷出版级闭包审查 | 定义、输入、证明、边界、接口和练习答案状态矩阵 | 第二卷附录 Q-AA 与全书输入登记 |
 | Solidification 反射存在性 | 集合生成局部化、局部对象判别、kernel localizing、Dirac-to-measure 正交 | $D(\mathbf{CondAb})$ 可展示性 / Scholze solidification 识别 |
 | Solid kernel 张量理想性 | 张量理想生成元判别、自由凝聚对象张量泛性质、归约到测度张量计算 | profinite 测度张量公式 / $\ker L^\square=\mathcal N_\square$ |
 | Analytic localization | analytic cone 局部对象、analyticization 泛性质、张量下降的形式后果、solid 特例 | analytic ring 公理推出 localization 与 kernel 张量理想 |

@@ -973,5 +973,656 @@
   "source": {
     "repository": "https://github.com/glenzli/curio",
     "path": "books/condensed-mathematics"
+  },
+  "locales": {
+    "en": {
+      "label": "English",
+      "title": "Lectures on Condensed Mathematics",
+      "description": "Four volumes on the foundations of condensed mathematics, solid and analytic structures, complex geometry and coherent duality, and formalization and computation.",
+      "volumeTitles": {
+        "volume-1": "Volume I · Foundations of Condensed Mathematics",
+        "volume-2": "Volume II · Solid, Analytic, and Liquid Structures",
+        "volume-3": "Volume III · Complex Geometry and Coherent Duality",
+        "volume-4": "Volume IV · Formalization, Computations, and Examples"
+      },
+      "chapters": {
+        "readme": {
+          "title": "Lectures on Condensed Mathematics",
+          "file": "locales/en/README.md"
+        },
+        "volume-1-readme": {
+          "title": "Volume guide",
+          "file": "locales/en/volume-1/README.md"
+        },
+        "volume-1-00-preface-and-plan": {
+          "title": "Preface — Why Condensed Mathematics?",
+          "file": "locales/en/volume-1/00_preface_and_plan.md"
+        },
+        "volume-1-01-sites-and-sheaves": {
+          "title": "Chapter 1 — Sites, Covers, and the Sheaf Condition",
+          "file": "locales/en/volume-1/01_sites_and_sheaves.md"
+        },
+        "volume-1-02-compact-hausdorff-and-profinite": {
+          "title": "Chapter 2 — Compact Hausdorff and Profinite Spaces",
+          "file": "locales/en/volume-1/02_compact_hausdorff_and_profinite.md"
+        },
+        "volume-1-03-condensed-sets": {
+          "title": "Chapter 3 — Condensed Sets",
+          "file": "locales/en/volume-1/03_condensed_sets.md"
+        },
+        "volume-1-04-condensed-abelian-groups": {
+          "title": "Chapter 4 — Condensed Abelian Groups",
+          "file": "locales/en/volume-1/04_condensed_abelian_groups.md"
+        },
+        "volume-1-05-comparison-of-test-sites": {
+          "title": "Chapter 5 — Comparing Test Sites",
+          "file": "locales/en/volume-1/05_comparison_of_test_sites.md"
+        },
+        "volume-1-06-extremally-disconnected-spaces": {
+          "title": "Chapter 6 — Extremally Disconnected Spaces",
+          "file": "locales/en/volume-1/06_extremally_disconnected_spaces.md"
+        },
+        "volume-1-07-free-objects-and-projectives": {
+          "title": "Chapter 7 — Free Objects and Projective Generators",
+          "file": "locales/en/volume-1/07_free_objects_and_projectives.md"
+        },
+        "volume-1-08-exactness-and-first-ext": {
+          "title": "Chapter 8 — Detecting Exactness and the First Ext Group",
+          "file": "locales/en/volume-1/08_exactness_and_first_ext.md"
+        },
+        "volume-1-09-tensor-products-and-condensed-rings": {
+          "title": "Chapter 9 — Tensor Products and Condensed Rings",
+          "file": "locales/en/volume-1/09_tensor_products_and_condensed_rings.md"
+        },
+        "volume-1-10-condensed-modules": {
+          "title": "Chapter 10 — Condensed Modules",
+          "file": "locales/en/volume-1/10_condensed_modules.md"
+        },
+        "volume-1-11-derived-tensor-and-tor": {
+          "title": "Chapter 11 — Derived Tensor Products and Tor",
+          "file": "locales/en/volume-1/11_derived_tensor_and_tor.md"
+        },
+        "volume-1-12-solid-abelian-groups": {
+          "title": "Chapter 12 — Solid Abelian Groups",
+          "file": "locales/en/volume-1/12_solid_abelian_groups.md"
+        },
+        "volume-1-13-solid-tensor-products": {
+          "title": "Chapter 13 — Solid Tensor Products",
+          "file": "locales/en/volume-1/13_solid_tensor_products.md"
+        },
+        "volume-1-14-analytic-rings": {
+          "title": "Chapter 14 — Analytic Rings",
+          "file": "locales/en/volume-1/14_analytic_rings.md"
+        },
+        "volume-1-15-globalization-and-duality": {
+          "title": "Chapter 15 — An Outline of Globalization and Coherent Duality",
+          "file": "locales/en/volume-1/15_globalization_and_duality.md"
+        },
+        "volume-1-solutions": {
+          "title": "Solutions to Volume I",
+          "file": "locales/en/volume-1/SOLUTIONS.md"
+        },
+        "volume-1-a-universes-and-size": {
+          "title": "Appendix A — Universes, Cardinal Bounds, and Smallness",
+          "file": "locales/en/volume-1/A_universes_and_size.md"
+        },
+        "volume-1-b-site-comparison-theorem": {
+          "title": "Appendix B — The Comparison Theorem for Sites",
+          "file": "locales/en/volume-1/B_site_comparison_theorem.md"
+        },
+        "volume-1-c-sheaves-of-abelian-groups": {
+          "title": "Appendix C — Categorical Properties of Sheaves of Abelian Groups",
+          "file": "locales/en/volume-1/C_sheaves_of_abelian_groups.md"
+        },
+        "volume-1-d-stone-gleason": {
+          "title": "Appendix D — Stone Duality and Gleason Covers",
+          "file": "locales/en/volume-1/D_stone_gleason.md"
+        },
+        "volume-1-e-sheaf-modules-and-internal-hom": {
+          "title": "Appendix E — Sheaves of Modules, Internal Hom, and Derived Tensor",
+          "file": "locales/en/volume-1/E_sheaf_modules_and_internal_hom.md"
+        },
+        "volume-1-f-nobeling-and-solid-calculations": {
+          "title": "Appendix F — Nöbeling's Theorem and Solid Calculations",
+          "file": "locales/en/volume-1/F_nobeling_and_solid_calculations.md"
+        },
+        "volume-1-g-basic-ext-and-tor-calculations": {
+          "title": "Appendix G — Basic Ext and Tor Calculations",
+          "file": "locales/en/volume-1/G_basic_ext_and_tor_calculations.md"
+        },
+        "volume-1-h-exact-sheafification-and-derived-tools": {
+          "title": "Appendix H — Exact Sheafification and Derived Tools",
+          "file": "locales/en/volume-1/H_exact_sheafification_and_derived_tools.md"
+        },
+        "volume-1-i-horseshoe-and-derived-functor-formalism": {
+          "title": "Appendix I — The Horseshoe Lemma and Derived Functors",
+          "file": "locales/en/volume-1/I_horseshoe_and_derived_functor_formalism.md"
+        },
+        "volume-1-j-regular-open-and-gleason-cover-details": {
+          "title": "Appendix J — Regular Open Algebras and Gleason Covers",
+          "file": "locales/en/volume-1/J_regular_open_and_gleason_cover_details.md"
+        },
+        "volume-1-k-ed-cover-detection-and-effective-epimorphisms": {
+          "title": "Appendix K — Detection by Extremally Disconnected Covers and Effective Epimorphisms",
+          "file": "locales/en/volume-1/K_ed_cover_detection_and_effective_epimorphisms.md"
+        },
+        "volume-1-l-boundary-examples-and-counterexamples": {
+          "title": "Appendix L — Boundary Examples and Counterexamples",
+          "file": "locales/en/volume-1/L_boundary_examples_and_counterexamples.md"
+        },
+        "volume-1-m-worked-ext-tor-examples": {
+          "title": "Appendix M — Worked Examples of Ext and Tor",
+          "file": "locales/en/volume-1/M_worked_ext_tor_examples.md"
+        },
+        "volume-1-n-stone-duality-full-proof": {
+          "title": "Appendix N — A Complete Proof of Stone Duality",
+          "file": "locales/en/volume-1/N_stone_duality_full_proof.md"
+        },
+        "volume-1-o-gleason-projectivity-modules": {
+          "title": "Appendix O — Proofs for Gleason's Projectivity Theorem",
+          "file": "locales/en/volume-1/O_gleason_projectivity_modules.md"
+        },
+        "volume-1-p-nobeling-proof-modules": {
+          "title": "Appendix P — Proofs Related to Nöbeling's Theorem",
+          "file": "locales/en/volume-1/P_nobeling_proof_modules.md"
+        },
+        "volume-1-notation": {
+          "title": "Notation",
+          "file": "locales/en/volume-1/NOTATION.md"
+        },
+        "volume-1-sources": {
+          "title": "Sources and Citation Conventions",
+          "file": "locales/en/volume-1/SOURCES.md"
+        },
+        "volume-2-readme": {
+          "title": "Volume guide",
+          "file": "locales/en/volume-2/README.md"
+        },
+        "volume-2-00-preface-and-scope": {
+          "title": "Prologue: Themes and Scope of Volume II",
+          "file": "locales/en/volume-2/00_preface_and_scope.md"
+        },
+        "volume-2-01-solid-derived-categories": {
+          "title": "Chapter 1. The Solid Derived Category",
+          "file": "locales/en/volume-2/01_solid_derived_categories.md"
+        },
+        "volume-2-02-solid-rings-and-modules": {
+          "title": "Chapter 2. Solid Rings and Solid Modules",
+          "file": "locales/en/volume-2/02_solid_rings_and_modules.md"
+        },
+        "volume-2-03-analytic-rings-formal-conditions": {
+          "title": "Chapter 3. The Axioms of an Analytic Ring",
+          "file": "locales/en/volume-2/03_analytic_rings_formal_conditions.md"
+        },
+        "volume-2-04-analyticization-and-bousfield-localization": {
+          "title": "Chapter 4. Analyticization and Bousfield Localization",
+          "file": "locales/en/volume-2/04_analyticization_and_bousfield_localization.md"
+        },
+        "volume-2-05-liquid-vector-spaces": {
+          "title": "Chapter 5. An Introduction to Liquid Vector Spaces",
+          "file": "locales/en/volume-2/05_liquid_vector_spaces.md"
+        },
+        "volume-2-06-discrete-huber-pairs-and-analytic-rings": {
+          "title": "Chapter 6. Discrete Huber Pairs and Analytic Rings",
+          "file": "locales/en/volume-2/06_discrete_huber_pairs_and_analytic_rings.md"
+        },
+        "volume-2-07-coherent-duality-and-f-shriek": {
+          "title": "Chapter 7. f_!, the Projection Formula, and Coherent Duality",
+          "file": "locales/en/volume-2/07_coherent_duality_and_f_shriek.md"
+        },
+        "volume-2-08-complex-geometry-language": {
+          "title": "Chapter 8. Categorical Language for Complex Geometry",
+          "file": "locales/en/volume-2/08_complex_geometry_language.md"
+        },
+        "volume-2-solutions": {
+          "title": "Volume II. Solutions and Supplementary Notes for Instructors",
+          "file": "locales/en/volume-2/SOLUTIONS.md"
+        },
+        "volume-2-a-input-theorems-and-proof-roadmap": {
+          "title": "Appendix A. Input Theorems and Their Proofs",
+          "file": "locales/en/volume-2/A_input_theorems_and_proof_roadmap.md"
+        },
+        "volume-2-b-worked-examples-and-type-checks": {
+          "title": "Appendix B. Worked Examples and Type Checks",
+          "file": "locales/en/volume-2/B_worked_examples_and_type_checks.md"
+        },
+        "volume-2-c-bousfield-localization-formalism": {
+          "title": "Appendix C. Formal Results on Bousfield Localization and Analyticization",
+          "file": "locales/en/volume-2/C_bousfield_localization_formalism.md"
+        },
+        "volume-2-d-precise-input-theorem-register": {
+          "title": "Appendix D. Register of Input Theorems for Volume II",
+          "file": "locales/en/volume-2/D_precise_input_theorem_register.md"
+        },
+        "volume-2-e-localization-technical-lemmas": {
+          "title": "Appendix E. Technical Lemmas on Localization",
+          "file": "locales/en/volume-2/E_localization_technical_lemmas.md"
+        },
+        "volume-2-f-adjoint-functor-and-projection-formula": {
+          "title": "Appendix F. Adjoints and the Projection Formula",
+          "file": "locales/en/volume-2/F_adjoint_functor_and_projection_formula.md"
+        },
+        "volume-2-g-cech-descent-and-totalization": {
+          "title": "Appendix G. Čech Descent and Totalization",
+          "file": "locales/en/volume-2/G_cech_descent_and_totalization.md"
+        },
+        "volume-2-h-compact-generation-and-generator-tests": {
+          "title": "Appendix H. Compact Generation, Localizing Subcategories, and Generator Tests",
+          "file": "locales/en/volume-2/H_compact_generation_and_generator_tests.md"
+        },
+        "volume-2-i-analytic-ring-axioms-and-failure-modes": {
+          "title": "Appendix I. The Analytic Ring Axiom and Failure Modes",
+          "file": "locales/en/volume-2/I_analytic_ring_axioms_and_failure_modes.md"
+        },
+        "volume-2-j-liquid-banach-frechet-boundaries": {
+          "title": "Appendix J. Liquid, Banach, and Fréchet Spaces",
+          "file": "locales/en/volume-2/J_liquid_banach_frechet_boundaries.md"
+        },
+        "volume-2-k-monoidal-bousfield-localization-details": {
+          "title": "Appendix K. Monoidal Bousfield Localization",
+          "file": "locales/en/volume-2/K_monoidal_bousfield_localization_details.md"
+        },
+        "volume-2-l-closed-monoidal-localization-and-internal-hom": {
+          "title": "Appendix L. Closed Monoidal Localization and Internal Hom",
+          "file": "locales/en/volume-2/L_closed_monoidal_localization_and_internal_hom.md"
+        },
+        "volume-2-m-solid-localization-generation-and-completion": {
+          "title": "Appendix M. Generators, Reflection, and Completion in Solid Localization",
+          "file": "locales/en/volume-2/M_solid_localization_generation_and_completion.md"
+        },
+        "volume-2-n-analytic-descent-and-rational-localization-obligations": {
+          "title": "Appendix N. Hypotheses for Analytic Descent and Rational Localization",
+          "file": "locales/en/volume-2/N_analytic_descent_and_rational_localization_obligations.md"
+        },
+        "volume-2-o-presentable-localization-and-exactness": {
+          "title": "Appendix O. Presentable Stable Localization and Exactness",
+          "file": "locales/en/volume-2/O_presentable_localization_and_exactness.md"
+        },
+        "volume-2-p-liquid-frechet-complexes-and-closed-range": {
+          "title": "Appendix P. Liquid Objects, Fréchet Complexes, and Closed Range",
+          "file": "locales/en/volume-2/P_liquid_frechet_complexes_and_closed_range.md"
+        },
+        "volume-2-q-solid-main-theorem-package": {
+          "title": "Appendix Q. The Main Structure Results for Solid Objects",
+          "file": "locales/en/volume-2/Q_solid_main_theorem_package.md"
+        },
+        "volume-2-r-analytic-main-theorem-package": {
+          "title": "Appendix R. The Main Structure Results for Analytic Rings",
+          "file": "locales/en/volume-2/R_analytic_main_theorem_package.md"
+        },
+        "volume-2-s-liquid-main-theorem-package": {
+          "title": "Appendix S. The Main Structure Results for Liquid Objects",
+          "file": "locales/en/volume-2/S_liquid_main_theorem_package.md"
+        },
+        "volume-2-t-mainline-closure-theorem": {
+          "title": "Appendix T. The Common Framework for Solid, Analytic, and Liquid Structures",
+          "file": "locales/en/volume-2/T_mainline_closure_theorem.md"
+        },
+        "volume-2-v-solidification-reflection-proof": {
+          "title": "Appendix V. Existence of the Solid Reflection",
+          "file": "locales/en/volume-2/V_solidification_reflection_proof.md"
+        },
+        "volume-2-w-solid-tensor-ideal-proof-modules": {
+          "title": "Appendix W. The Tensor-Ideal Property of the Solid Kernel",
+          "file": "locales/en/volume-2/W_solid_tensor_ideal_proof_modules.md"
+        },
+        "volume-2-x-analytic-localization-proof-modules": {
+          "title": "Appendix X. The Proof of Analytic Localization",
+          "file": "locales/en/volume-2/X_analytic_localization_proof_modules.md"
+        },
+        "volume-2-y-rational-descent-proof-modules": {
+          "title": "Appendix Y. The Proof of Rational Descent",
+          "file": "locales/en/volume-2/Y_rational_descent_proof_modules.md"
+        },
+        "volume-2-z-liquid-realization-proof-modules": {
+          "title": "Appendix Z. Classical Spaces and Their Liquid Objects",
+          "file": "locales/en/volume-2/Z_liquid_realization_proof_modules.md"
+        },
+        "volume-2-aa-scholze-clausen-scholze-core-theorem-atlas": {
+          "title": "Appendix AA. A Guide to the Core Theorems of Scholze and Clausen–Scholze",
+          "file": "locales/en/volume-2/AA_scholze_clausen_scholze_core_theorem_atlas.md"
+        },
+        "volume-2-notation": {
+          "title": "Notation for Volume II",
+          "file": "locales/en/volume-2/NOTATION.md"
+        },
+        "volume-2-sources": {
+          "title": "Sources for Volume II",
+          "file": "locales/en/volume-2/SOURCES.md"
+        },
+        "volume-3-readme": {
+          "title": "Volume guide",
+          "file": "locales/en/volume-3/README.md"
+        },
+        "volume-3-00-preface-and-goals": {
+          "title": "Prologue: From Function Spaces to Theorems in Complex Geometry",
+          "file": "locales/en/volume-3/00_preface_and_goals.md"
+        },
+        "volume-3-01-complex-analytic-spaces-condensed-language": {
+          "title": "Chapter 1: The Condensed Language of Complex Analytic Spaces",
+          "file": "locales/en/volume-3/01_complex_analytic_spaces_condensed_language.md"
+        },
+        "volume-3-02-coherent-sheaves-and-derived-categories": {
+          "title": "Chapter 2: Coherent Sheaves, Perfect Complexes, and a Point-Supported Example",
+          "file": "locales/en/volume-3/02_coherent_sheaves_and_derived_categories.md"
+        },
+        "volume-3-03-dolbeault-complexes-and-liquid-modules": {
+          "title": "Chapter 3: The Dolbeault Resolution and Liquid Complexes",
+          "file": "locales/en/volume-3/03_dolbeault_complexes_and_liquid_modules.md"
+        },
+        "volume-3-04-finiteness-of-coherent-cohomology": {
+          "title": "Chapter 4: Why Coherent Cohomology Becomes Finite-Dimensional",
+          "file": "locales/en/volume-3/04_finiteness_of_coherent_cohomology.md"
+        },
+        "volume-3-05-serre-duality": {
+          "title": "Chapter 5: From the Integration Pairing to Serre Duality",
+          "file": "locales/en/volume-3/05_serre_duality.md"
+        },
+        "volume-3-06-gaga": {
+          "title": "Chapter 6: Properness, Analytification, and Derived GAGA",
+          "file": "locales/en/volume-3/06_gaga.md"
+        },
+        "volume-3-07-hirzebruch-riemann-roch": {
+          "title": "Chapter 7: Euler Characteristics, Characteristic Classes, and Riemann–Roch",
+          "file": "locales/en/volume-3/07_hirzebruch_riemann_roch.md"
+        },
+        "volume-3-08-six-functors-and-outlook": {
+          "title": "Chapter 8: Pushforward with Compact Support, Base Change, and Duality",
+          "file": "locales/en/volume-3/08_six_functors_and_outlook.md"
+        },
+        "volume-3-solutions": {
+          "title": "Volume III: Solutions and Supplementary Proofs",
+          "file": "locales/en/volume-3/SOLUTIONS.md"
+        },
+        "volume-3-a-proof-roadmap-for-complex-geometry": {
+          "title": "Appendix A: Proof Roadmap for the Complex Geometry Theorems",
+          "file": "locales/en/volume-3/A_proof_roadmap_for_complex_geometry.md"
+        },
+        "volume-3-b-classical-to-condensed-dictionary": {
+          "title": "Appendix B: A Dictionary Between Classical and Condensed Geometry",
+          "file": "locales/en/volume-3/B_classical_to_condensed_dictionary.md"
+        },
+        "volume-3-c-stein-cech-and-coherent-resolutions": {
+          "title": "Appendix C: Stein Spaces, Čech Cohomology, and Coherent Resolutions",
+          "file": "locales/en/volume-3/C_stein_cech_and_coherent_resolutions.md"
+        },
+        "volume-3-d-dolbeault-and-serre-calculations": {
+          "title": "Appendix D: Computations with Dolbeault Cohomology and Serre Duality",
+          "file": "locales/en/volume-3/D_dolbeault_and_serre_calculations.md"
+        },
+        "volume-3-e-gaga-and-riemann-roch-examples": {
+          "title": "Appendix E: GAGA and Riemann–Roch Examples",
+          "file": "locales/en/volume-3/E_gaga_and_riemann_roch_examples.md"
+        },
+        "volume-3-f-classical-complex-geometry-prerequisites": {
+          "title": "Appendix F: Classical Input Theorems in Complex Geometry",
+          "file": "locales/en/volume-3/F_classical_complex_geometry_prerequisites.md"
+        },
+        "volume-3-g-dependency-chain-for-complex-geometry": {
+          "title": "Appendix G: Dependencies of the Main Complex Geometry Theorems",
+          "file": "locales/en/volume-3/G_dependency_chain_for_complex_geometry.md"
+        },
+        "volume-3-h-p1-line-bundle-cech-calculation": {
+          "title": "Appendix H: Čech Cohomology of Line Bundles on \\mathbb P^1",
+          "file": "locales/en/volume-3/H_p1_line_bundle_cech_calculation.md"
+        },
+        "volume-3-i-cech-hypercohomology-and-spectral-sequences": {
+          "title": "Appendix I: Čech Hypercohomology and Spectral Sequences",
+          "file": "locales/en/volume-3/I_cech_hypercohomology_and_spectral_sequences.md"
+        },
+        "volume-3-j-serre-duality-formalism": {
+          "title": "Appendix J: The Formal Argument for Serre Duality",
+          "file": "locales/en/volume-3/J_serre_duality_formalism.md"
+        },
+        "volume-3-k-gaga-and-riemann-roch-formal-consequences": {
+          "title": "Appendix K: Formal Consequences of GAGA and Riemann–Roch",
+          "file": "locales/en/volume-3/K_gaga_and_riemann_roch_formal_consequences.md"
+        },
+        "volume-3-l-fredholm-hodge-finiteness": {
+          "title": "Appendix L: The Fredholm–Hodge Argument for Finiteness",
+          "file": "locales/en/volume-3/L_fredholm_hodge_finiteness.md"
+        },
+        "volume-3-m-finite-resolutions-and-spectral-sequence-finiteness": {
+          "title": "Appendix M: Finite Resolutions, Spectral Sequences, and Finiteness",
+          "file": "locales/en/volume-3/M_finite_resolutions_and_spectral_sequence_finiteness.md"
+        },
+        "volume-3-n-fine-sheaves-and-dolbeault-resolution-details": {
+          "title": "Appendix N: Fine Sheaves and the Dolbeault Resolution",
+          "file": "locales/en/volume-3/N_fine_sheaves_and_dolbeault_resolution_details.md"
+        },
+        "volume-3-o-vector-bundle-to-coherent-serre-formal-reduction": {
+          "title": "Appendix O: From Vector Bundle Duality to the Ext Form for Coherent Sheaves",
+          "file": "locales/en/volume-3/O_vector_bundle_to_coherent_serre_formal_reduction.md"
+        },
+        "volume-3-p-characteristic-classes-and-riemann-roch-algebra": {
+          "title": "Appendix P: Characteristic Classes, the Chern Character, and Riemann–Roch",
+          "file": "locales/en/volume-3/P_characteristic_classes_and_riemann_roch_algebra.md"
+        },
+        "volume-3-q-gaga-properness-and-derived-comparison-details": {
+          "title": "Appendix Q: Properness, Counterexamples, and Derived Comparison in GAGA",
+          "file": "locales/en/volume-3/Q_gaga_properness_and_derived_comparison_details.md"
+        },
+        "volume-3-r-dolbeault-local-poincare-details": {
+          "title": "Appendix R: The Analytic Proof of Local Dolbeault Exactness",
+          "file": "locales/en/volume-3/R_dolbeault_local_poincare_details.md"
+        },
+        "volume-3-s-projective-space-cohomology-bott-basic": {
+          "title": "Appendix S: Monomial Computations for Line Bundles on Projective Space",
+          "file": "locales/en/volume-3/S_projective_space_cohomology_bott_basic.md"
+        },
+        "volume-3-t-projective-space-serre-duality": {
+          "title": "Appendix T: Serre Duality for Line Bundles on Projective Space",
+          "file": "locales/en/volume-3/T_projective_space_serre_duality.md"
+        },
+        "volume-3-u-hrr-for-projective-space-line-bundles": {
+          "title": "Appendix U: Hirzebruch–Riemann–Roch for Line Bundles on Projective Space",
+          "file": "locales/en/volume-3/U_hrr_for_projective_space_line_bundles.md"
+        },
+        "volume-3-v-stein-cartan-and-coherent-sheaf-tools": {
+          "title": "Appendix V: Stein Spaces, Cartan's Theorems, and Coherent Sheaves",
+          "file": "locales/en/volume-3/V_stein_cartan_and_coherent_sheaf_tools.md"
+        },
+        "volume-3-w-regular-local-rings-and-coherent-resolutions": {
+          "title": "Appendix W: Regular Local Rings and Finite Resolutions of Coherent Sheaves",
+          "file": "locales/en/volume-3/W_regular_local_rings_and_coherent_resolutions.md"
+        },
+        "volume-3-x-finiteness-from-vector-bundle-cases": {
+          "title": "Appendix X: Passing Finiteness from Vector Bundles to Coherent Cohomology",
+          "file": "locales/en/volume-3/X_finiteness_from_vector_bundle_cases.md"
+        },
+        "volume-3-y-projective-gaga-proof-architecture": {
+          "title": "Appendix Y: The Proof of Projective GAGA",
+          "file": "locales/en/volume-3/Y_projective_gaga_proof_architecture.md"
+        },
+        "volume-3-z-elliptic-complexes-and-hodge-theorem": {
+          "title": "Appendix Z: Elliptic Complexes and the Hodge Theorem",
+          "file": "locales/en/volume-3/Z_elliptic_complexes_and_hodge_theorem.md"
+        },
+        "volume-3-aa-vector-bundle-serre-duality-from-hodge": {
+          "title": "Appendix AA: Serre Duality for Vector Bundles from Hodge Theory",
+          "file": "locales/en/volume-3/AA_vector_bundle_serre_duality_from_hodge.md"
+        },
+        "volume-3-ab-cartan-theorems-proof-modules": {
+          "title": "Appendix AB: Ingredients of the Proofs of Cartan's Theorems A and B",
+          "file": "locales/en/volume-3/AB_cartan_theorems_proof_modules.md"
+        },
+        "volume-3-ac-grauert-direct-image-and-finiteness": {
+          "title": "Appendix AC: Grauert's Direct Image Theorem and Finiteness",
+          "file": "locales/en/volume-3/AC_grauert_direct_image_and_finiteness.md"
+        },
+        "volume-3-ad-dualizing-complex-and-general-serre-duality": {
+          "title": "Appendix AD: Dualizing Complexes and General Serre Duality",
+          "file": "locales/en/volume-3/AD_dualizing_complex_and_general_serre_duality.md"
+        },
+        "volume-3-ae-grothendieck-riemann-roch-general-formalism": {
+          "title": "Appendix AE: The General Form of Grothendieck–Riemann–Roch",
+          "file": "locales/en/volume-3/AE_grothendieck_riemann_roch_general_formalism.md"
+        },
+        "volume-3-af-weierstrass-oka-coherence-local-algebra": {
+          "title": "Appendix AF: Weierstrass Division and the Local Algebra of Oka Coherence",
+          "file": "locales/en/volume-3/AF_weierstrass_oka_coherence_local_algebra.md"
+        },
+        "volume-3-ag-runge-cousin-and-cartan-b-mechanism": {
+          "title": "Appendix AG: Runge Approximation, Cousin Problems, and Cartan's Theorem B",
+          "file": "locales/en/volume-3/AG_runge_cousin_and_cartan_b_mechanism.md"
+        },
+        "volume-3-ah-hormander-l2-and-stein-vanishing": {
+          "title": "Appendix AH: Hörmander's L^2 Method and Stein Vanishing",
+          "file": "locales/en/volume-3/AH_hormander_l2_and_stein_vanishing.md"
+        },
+        "volume-3-ai-projective-gaga-graded-module-details": {
+          "title": "Appendix AI: Graded Modules in Projective GAGA",
+          "file": "locales/en/volume-3/AI_projective_gaga_graded_module_details.md"
+        },
+        "volume-3-aj-grothendieck-duality-construction-obligations": {
+          "title": "Appendix AJ: Constructing the Functors in Grothendieck Duality",
+          "file": "locales/en/volume-3/AJ_grothendieck_duality_construction_obligations.md"
+        },
+        "volume-3-ak-deformation-to-normal-cone-and-grr-modules": {
+          "title": "Appendix AK: Deformation to the Normal Cone in the Proof of GRR",
+          "file": "locales/en/volume-3/AK_deformation_to_normal_cone_and_grr_modules.md"
+        },
+        "volume-3-al-weierstrass-division-estimates": {
+          "title": "Appendix AL: Estimates for Weierstrass Division",
+          "file": "locales/en/volume-3/AL_weierstrass_division_estimates.md"
+        },
+        "volume-3-am-hormander-basic-estimate-and-closed-range": {
+          "title": "Appendix AM: Hörmander's Basic Estimate and the Closed-Range Argument",
+          "file": "locales/en/volume-3/AM_hormander_basic_estimate_and_closed_range.md"
+        },
+        "volume-3-an-grauert-banach-complex-and-direct-images": {
+          "title": "Appendix AN: Banach Complexes in the Proof of Grauert's Theorem",
+          "file": "locales/en/volume-3/AN_grauert_banach_complex_and_direct_images.md"
+        },
+        "volume-3-ao-formal-functions-and-gaga-algebraization": {
+          "title": "Appendix AO: Formal Functions, Formal GAGA, and Algebraization",
+          "file": "locales/en/volume-3/AO_formal_functions_and_gaga_algebraization.md"
+        },
+        "volume-3-ap-grr-localization-and-pushforward-compatibility": {
+          "title": "Appendix AP: Localization and Compatibility of Pushforward in GRR",
+          "file": "locales/en/volume-3/AP_grr_localization_and_pushforward_compatibility.md"
+        },
+        "volume-3-aq-main-theorem-package-and-condensed-closure": {
+          "title": "Appendix AQ: How the Main Theorems of Complex Geometry Fit Together",
+          "file": "locales/en/volume-3/AQ_main_theorem_package_and_condensed_closure.md"
+        },
+        "volume-3-ar-clausen-scholze-complex-geometry-core-theorem-atlas": {
+          "title": "Appendix AR: An Atlas of the Clausen–Scholze Theorems in Complex Geometry",
+          "file": "locales/en/volume-3/AR_clausen_scholze_complex_geometry_core_theorem_atlas.md"
+        },
+        "volume-3-notation": {
+          "title": "Notation for Volume III",
+          "file": "locales/en/volume-3/NOTATION.md"
+        },
+        "volume-3-sources": {
+          "title": "Sources for Volume III",
+          "file": "locales/en/volume-3/SOURCES.md"
+        },
+        "volume-4-readme": {
+          "title": "Volume guide",
+          "file": "locales/en/volume-4/README.md"
+        },
+        "volume-4-00-preface-and-scope": {
+          "title": "Prelude: Turning definitions into verifiable computations",
+          "file": "locales/en/volume-4/00_preface_and_scope.md"
+        },
+        "volume-4-01-formalized-condensed-mathematics": {
+          "title": "Chapter 1: A machine-checkable specification of matching families",
+          "file": "locales/en/volume-4/01_formalized_condensed_mathematics.md"
+        },
+        "volume-4-02-site-and-sheaf-computations": {
+          "title": "Chapter 2: Computing with sites, covers, and the sheaf condition",
+          "file": "locales/en/volume-4/02_site_and_sheaf_computations.md"
+        },
+        "volume-4-03-ext-tor-computation-templates": {
+          "title": "Chapter 3: Computing Ext and Tor with projective resolutions",
+          "file": "locales/en/volume-4/03_ext_tor_computation_templates.md"
+        },
+        "volume-4-04-solid-tensor-examples": {
+          "title": "Chapter 4: Examples of the solid tensor product",
+          "file": "locales/en/volume-4/04_solid_tensor_examples.md"
+        },
+        "volume-4-05-analytic-ring-examples": {
+          "title": "Chapter 5: From Dirac combinations to measures",
+          "file": "locales/en/volume-4/05_analytic_ring_examples.md"
+        },
+        "volume-4-06-liquid-functional-analysis-examples": {
+          "title": "Chapter 6: Continuity and exactness in liquidification",
+          "file": "locales/en/volume-4/06_liquid_functional_analysis_examples.md"
+        },
+        "volume-4-07-pro-etale-and-condensed": {
+          "title": "Chapter 7: Projective local objects on two sites",
+          "file": "locales/en/volume-4/07_pro_etale_and_condensed.md"
+        },
+        "volume-4-08-catalogue-and-open-problems": {
+          "title": "Chapter 8: Condensed spectra, analytic localization, and the six operations",
+          "file": "locales/en/volume-4/08_catalogue_and_open_problems.md"
+        },
+        "volume-4-solutions": {
+          "title": "Solutions to Volume IV",
+          "file": "locales/en/volume-4/SOLUTIONS.md"
+        },
+        "volume-4-a-formalization-blueprints": {
+          "title": "Appendix A: Formalizing condensed computations",
+          "file": "locales/en/volume-4/A_formalization_blueprints.md"
+        },
+        "volume-4-b-worked-solutions-and-computations": {
+          "title": "Appendix B: Worked solutions and computation templates",
+          "file": "locales/en/volume-4/B_worked_solutions_and_computations.md"
+        },
+        "volume-4-c-solid-analytic-liquid-type-checks": {
+          "title": "Appendix C: Type checks for solid, analytic, and liquid objects",
+          "file": "locales/en/volume-4/C_solid_analytic_liquid_type_checks.md"
+        },
+        "volume-4-d-pro-etale-comparison-details": {
+          "title": "Appendix D: Details of the comparison with pro-étale geometry",
+          "file": "locales/en/volume-4/D_pro_etale_comparison_details.md"
+        },
+        "volume-4-e-current-directions-pyknotic-and-homotopy": {
+          "title": "Appendix E: Pyknotic objects and condensed homotopy",
+          "file": "locales/en/volume-4/E_current_directions_pyknotic_and_homotopy.md"
+        },
+        "volume-4-f-formal-proof-obligations-for-condensed-basics": {
+          "title": "Appendix F: Proof obligations for formalizing the foundations",
+          "file": "locales/en/volume-4/F_formal_proof_obligations_for_condensed_basics.md"
+        },
+        "volume-4-g-condensed-spectra-and-pyknotic-interfaces": {
+          "title": "Appendix G: Condensed spectra, pyknotic objects, and homotopy",
+          "file": "locales/en/volume-4/G_condensed_spectra_and_pyknotic_interfaces.md"
+        },
+        "volume-4-notation": {
+          "title": "Volume IV Notation",
+          "file": "locales/en/volume-4/NOTATION.md"
+        },
+        "volume-4-sources": {
+          "title": "Volume IV Sources",
+          "file": "locales/en/volume-4/SOURCES.md"
+        },
+        "glossary": {
+          "title": "Glossary",
+          "file": "locales/en/GLOSSARY.md"
+        },
+        "theorem-index": {
+          "title": "Theorem Index",
+          "file": "locales/en/THEOREM_INDEX.md"
+        },
+        "solutions": {
+          "title": "Solutions to Lectures on Condensed Mathematics",
+          "file": "locales/en/SOLUTIONS.md"
+        },
+        "input-theorem-register": {
+          "title": "Register of External Input Theorems",
+          "file": "locales/en/INPUT_THEOREM_REGISTER.md"
+        },
+        "dependency-graph": {
+          "title": "Dependencies in Lectures on Condensed Mathematics",
+          "file": "locales/en/DEPENDENCY_GRAPH.md"
+        },
+        "mainline-architecture": {
+          "title": "How the Lectures Fit Together",
+          "file": "locales/en/MAINLINE_ARCHITECTURE.md"
+        }
+      }
+    }
   }
 }

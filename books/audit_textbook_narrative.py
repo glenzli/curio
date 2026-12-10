@@ -174,7 +174,7 @@ def audit_book(book: str) -> list[Finding]:
         all_heading_titles = [
             SECTION_PREFIX.sub("", title.strip()).strip() for title in HEADING.findall(text)
         ]
-        exercise_titles = {"练习", "习题", "综合练习"}
+        exercise_titles = {"练习", "习题", "综合练习", "Exercises"}
         if requires_exercises(book, path) and not exercise_titles.intersection(all_heading_titles):
             findings.append(Finding("ERROR", path, "missing exercise section"))
 
